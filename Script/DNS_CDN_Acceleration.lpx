@@ -1,5 +1,5 @@
 #!name = DNS & CDN 加速
-#!desc = 对齐 PassWall2 + OxiDNS 一致性架构：默认国内直走全局加密 DNS，全量 Google 走代理，Apple/Microsoft 国内 CDN 阿里+腾讯双上游竞速，局域网/Tailscale MagicDNS 走系统 DNS，并置顶放行广告规则防误杀域名
+#!desc = 对齐 PassWall2 + OxiDNS 一致性架构：默认国内直走全局加密 DNS，全量 Google 走代理，Apple/Microsoft 国内 CDN 阿里+腾讯双上游竞速，局域网走系统 DNS，并置顶放行广告规则防误杀域名
 #!author = GFBG-IT
 #!homepage = https://github.com/GFBG-IT/Loon-Worker
 #!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Server.png
@@ -62,7 +62,6 @@ dns.msftncsi.com = server:"223.5.5.5,119.29.29.29"
 *.localdomain = server:system
 *.home.arpa = server:system
 *.id.ui.direct = server:system
-*.ts.net = server:system
 router.synology.com = server:system
 router.asus.com = server:system
 routerlogin.net = server:system

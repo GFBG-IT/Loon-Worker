@@ -1,5 +1,5 @@
 # 自定义直连与 BT/PT 规则
-# RuleCount: 223
+# RuleCount: 222
 # Updated: 2026-12-10
 
 # 1. 操作系统 & 网络连接检测
@@ -61,7 +61,6 @@ AND,((PROTOCOL,UDP),(DEST-PORT,4500))
 AND,((PROTOCOL,UDP),(DEST-PORT,41641))
 DOMAIN-SUFFIX,ntp.org
 DOMAIN-SUFFIX,ntp-sz.chl.la
-DOMAIN-SUFFIX,ts.net
 # 10. 智能设备 & 手机厂商
 DOMAIN-SUFFIX,asus.com
 DOMAIN-SUFFIX,tp-link.com
