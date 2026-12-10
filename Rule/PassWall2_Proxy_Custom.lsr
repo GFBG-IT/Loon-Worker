@@ -1,0 +1,69 @@
+# 自定义代理规则
+# RuleCount: 60
+# Updated: 2026-12-10
+
+# 常用站点
+DOMAIN-SUFFIX,jable.tv
+DOMAIN-SUFFIX,javtape.net
+DOMAIN-SUFFIX,18hlw.com
+DOMAIN-SUFFIX,heiliao.com
+DOMAIN-SUFFIX,g-mh.org
+DOMAIN-SUFFIX,javtrailers.com
+DOMAIN-SUFFIX,xsijishe.net
+DOMAIN-SUFFIX,51cg1.com
+DOMAIN-SUFFIX,huangguoai.com
+DOMAIN-SUFFIX,huangguoai.ai
+DOMAIN-SUFFIX,hgai13.com
+DOMAIN-SUFFIX,cz01.tv
+DOMAIN-SUFFIX,4kcz.com
+DOMAIN-SUFFIX,czzy.top
+DOMAIN-SUFFIX,cz4k.com
+DOMAIN-SUFFIX,hstream.moe
+DOMAIN-SUFFIX,user.one
+DOMAIN-SUFFIX,supjav.blog
+DOMAIN-SUFFIX,supjav.com
+DOMAIN-SUFFIX,supremejav.com
+DOMAIN-SUFFIX,girigirilove.icu
+DOMAIN-SUFFIX,native.guazi
+DOMAIN-SUFFIX,cilixiong.cc
+DOMAIN-SUFFIX,rou.video
+DOMAIN-SUFFIX,heitaodj.com
+# immortalwrt
+DOMAIN-SUFFIX,immortalwrt.org
+# 自定义
+DOMAIN-SUFFIX,masuit.net
+DOMAIN-SUFFIX,ldqk.xyz
+DOMAIN-SUFFIX,skk.moe
+DOMAIN-SUFFIX,bookfere.com
+DOMAIN-SUFFIX,station-drivers.com
+DOMAIN-SUFFIX,wallhaven.cc
+DOMAIN-SUFFIX,mgate.xyz
+DOMAIN-SUFFIX,argsment.com
+DOMAIN-SUFFIX,sms-activate.io
+DOMAIN-SUFFIX,nikkinikki.pages.dev
+DOMAIN-SUFFIX,momomomo.pages.dev
+DOMAIN-SUFFIX,blog.suysker.xyz
+DOMAIN-SUFFIX,qichiyu.com
+DOMAIN-SUFFIX,anti-ad.net
+DOMAIN-SUFFIX,icoa.cn
+DOMAIN-SUFFIX,bufanche.com
+DOMAIN-SUFFIX,kelee.one
+DOMAIN,www.nsloon.com
+DOMAIN,c0.jdbstatic.com
+DOMAIN-KEYWORD,missav
+# 本地规则迁移与拓展
+DOMAIN-SUFFIX,youplay-app.com
+DOMAIN-SUFFIX,honeygain.com
+DOMAIN-SUFFIX,amiao.app
+DOMAIN-SUFFIX,rc-backup.com
+DOMAIN-SUFFIX,tailwindcss.com
+DOMAIN-SUFFIX,tailwindui.com
+# 网盘补充
+DOMAIN-SUFFIX,dash.ai
+DOMAIN-SUFFIX,docsend.com
+DOMAIN-SUFFIX,hellofax.com
+DOMAIN-SUFFIX,hellosign.com
+DOMAIN-SUFFIX,megaad.nz
+DOMAIN-SUFFIX,megapay.nz
+DOMAIN-SUFFIX,megas4.com
+DOMAIN-SUFFIX,transfer.it

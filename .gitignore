@@ -1,0 +1,6 @@
+# Local private Loon configs & backups (NEVER commit)
+*.lcf
+backup/
+loon_dns_cdn.md
+.DS_Store
+Thumbs.db

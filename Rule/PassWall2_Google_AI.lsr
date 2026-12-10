@@ -1,0 +1,50 @@
+# Google AI 独立代理规则
+# RuleCount: 39
+# Updated: 2026-12-10
+
+# > Gemini / AI Studio / NotebookLM / Jules / DeepMind
+DOMAIN,ai.google.dev
+DOMAIN,aida.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN,aistudio.google.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,bard.google.com
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,g.ai
+DOMAIN,geller-pa.googleapis.com
+DOMAIN-SUFFIX,gemini.google
+DOMAIN,gemini.google.com
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,jules.google
+DOMAIN,jules.google.com
+DOMAIN-SUFFIX,labs.google
+DOMAIN,makersuite.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN,notebooklm.google.com
+DOMAIN,proactivebackend-pa.googleapis.com
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+
+# > Google Antigravity
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+AND,((DOMAIN-KEYWORD,antigravity-auto-updater-),(DOMAIN-SUFFIX,run.app))
+
+# > Vertex AI
+DOMAIN,aiplatform.googleapis.com
+
+# > Google FCM / Trust Services / DNS（与 PassWall2 Google_Services 对齐，仅保留 8.8.8.8 / 8.8.4.4）
+DOMAIN-SUFFIX,pki.goog
+DOMAIN,mtalk.google.com
+DOMAIN,mtalk4.google.com
+DOMAIN,mtalk-dev.google.com
+DOMAIN,mtalk-staging.google.com
+DOMAIN-WILDCARD,alt?-mtalk.google.com
+IP-CIDR,8.8.8.8/32,no-resolve
+IP-CIDR,8.8.4.4/32,no-resolve

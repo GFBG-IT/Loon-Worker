@@ -1,0 +1,37 @@
+# AI 补充代理规则
+# RuleCount: 26
+# Updated: 2026-12-10
+
+# > Microsoft Copilot / Bing AI（优先于 Microsoft 直连，对应 7C）
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,sydney.bing.com
+DOMAIN-SUFFIX,edgeservices.bing.com
+
+# > AI 编程工具
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursor.com
+DOMAIN,server.codeium.com
+DOMAIN,server.self-serve.windsurf.com
+DOMAIN-SUFFIX,cloud.zed.dev
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,api.jetbrains.ai
+
+# > 模型 / 聚合 / 网关
+DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,ai.com
+DOMAIN,gateway.ai.cloudflare.com
+DOMAIN-SUFFIX,bridge.claudeusercontent.com
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+
+# > AI 创作
+DOMAIN-SUFFIX,jasper.ai
+DOMAIN-SUFFIX,openart.ai
+DOMAIN-SUFFIX,clipdrop.co

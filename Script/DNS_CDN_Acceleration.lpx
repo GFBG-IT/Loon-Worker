@@ -1,0 +1,89 @@
+#!name = DNS & CDN 加速
+#!desc = 对齐 PassWall2 + OxiDNS 一致性架构：默认国内直走全局加密 DNS，全量 Google 走代理，Apple/Microsoft 国内 CDN 阿里+腾讯双上游竞速，局域网/Tailscale MagicDNS 走系统 DNS，并置顶放行广告规则防误杀域名
+#!author = GFBG-IT
+#!homepage = https://github.com/GFBG-IT/Loon-Worker
+#!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Server.png
+#!loon_version = 3.5.3(1021)
+#!date = 2026-12-10
+#!tag = DNS, CDN
+#!type = normal
+
+[Host]
+# > IPv6 本地主机
+ip6-localhost = ::1
+ip6-loopback = ::1
+ip6-localnet = fe00::0
+ip6-mcastprefix = ff00::0
+ip6-allnodes = ff02::1
+ip6-allrouters = ff02::2
+ip6-allhosts = ff02::3
+
+# > iOS / Apple 下载加速（CNAME 别名 + 阿里/腾讯双上游竞速）
+updates.cdn-apple.com = updates.g.aaplimg.com, server="223.5.5.5,119.29.29.29"
+iosapps.itunes.apple.com = iosapps.itunes.g.aaplimg.com, server="223.5.5.5,119.29.29.29"
+
+# > Apple 国内 CDN 加速（阿里/腾讯双上游竞速）
+apple.com = server:"223.5.5.5,119.29.29.29"
+*.apple.com = server:"223.5.5.5,119.29.29.29"
+*.icloud.com = server:"223.5.5.5,119.29.29.29"
+*.icloud.com.cn = server:"223.5.5.5,119.29.29.29"
+*.icloud-content.com = server:"223.5.5.5,119.29.29.29"
+*.mzstatic.com = server:"223.5.5.5,119.29.29.29"
+*.cdn-apple.com = server:"223.5.5.5,119.29.29.29"
+*.aaplimg.com = server:"223.5.5.5,119.29.29.29"
+*.itunes.com = server:"223.5.5.5,119.29.29.29"
+*.itunes-nocookie.com = server:"223.5.5.5,119.29.29.29"
+*.apple-cloudkit.com = server:"223.5.5.5,119.29.29.29"
+*.apple-dns.net = server:"223.5.5.5,119.29.29.29"
+*.apple-mapkit.com = server:"223.5.5.5,119.29.29.29"
+*.me.com = server:"223.5.5.5,119.29.29.29"
+*.mac.com = server:"223.5.5.5,119.29.29.29"
+
+# > Microsoft 国内 CDN 加速（阿里/腾讯双上游竞速，防海外解析漂移）
+*.windowsupdate.com = server:"223.5.5.5,119.29.29.29"
+*.delivery.mp.microsoft.com = server:"223.5.5.5,119.29.29.29"
+*.officecdn.microsoft.com = server:"223.5.5.5,119.29.29.29"
+*.download.microsoft.com = server:"223.5.5.5,119.29.29.29"
+*.microsoft.com = server:"223.5.5.5,119.29.29.29"
+*.msocdn.com = server:"223.5.5.5,119.29.29.29"
+*.office.net = server:"223.5.5.5,119.29.29.29"
+*.azure.cn = server:"223.5.5.5,119.29.29.29"
+*.live.cn = server:"223.5.5.5,119.29.29.29"
+*.msftconnecttest.com = server:"223.5.5.5,119.29.29.29"
+dns.msftncsi.com = server:"223.5.5.5,119.29.29.29"
+
+# > 政务 / 教育网
+*.gov.cn = server:"223.5.5.5,119.29.29.29"
+*.edu.cn = server:"223.5.5.5,119.29.29.29"
+
+# > 局域网与常见路由器管理地址
+*.lan = server:system
+*.local = server:system
+*.localdomain = server:system
+*.home.arpa = server:system
+*.id.ui.direct = server:system
+*.ts.net = server:system
+router.synology.com = server:system
+router.asus.com = server:system
+routerlogin.net = server:system
+orbilogin.com = server:system
+www.miwifi.com = server:system
+miwifi.com = server:system
+mediarouter.home = server:system
+tplogin.cn = server:system
+tplinklogin.net = server:system
+tplinkwifi.net = server:system
+melogin.cn = server:system
+falogin.cn = server:system
+tendawifi.com = server:system
+zte.home = server:system
+hiwifi.com = server:system
+hotspot.cslwifi.com = server:system
+
+[Rule]
+# > 广告规则防误杀直连放行（与 OxiDNS ad_rules @@ 例外对齐，配合 pin=true 优先于去广告插件）
+DOMAIN-SUFFIX,siteintercept.qualtrics.com,DIRECT
+DOMAIN-SUFFIX,us-east-1.prod.service.minerva.devices.a2z.com,DIRECT
+DOMAIN,events.mapbox.com,DIRECT
+DOMAIN,checkip.amazonaws.com,DIRECT
+DOMAIN,cactus.jd.com,DIRECT
