@@ -24,5 +24,3 @@
 
 - **专项代理**：`TikTok.lsr`、`AI.lsr`、`TestFlight.lsr`、`OneDrive.lsr`、`Dropbox.lsr`、`MEGA.lsr`、`GitHub.lsr`、`GitLab.lsr`、`Docker.lsr`、`YouTube.lsr`、`GlobalMedia.lsr`、`Telegram.lsr`、`GoogleFCM.lsr`、`Google.lsr`、`Proxy.lsr`
 - **国内与基础服务直连**：`DouYin.lsr`、`Apple.lsr`、`SteamCN.lsr`、`GlobalSign.lsr`、`NTPService.lsr`、`Microsoft.lsr`、`ChinaMaxNoIP.lsr`、`Direct.lsr`、`Lan.lsr`
-
-> 本地主配置 `*.lcf`（含订阅链接、私有节点/DDNS、Tailnet 域名与 MITM 证书）已由 `.gitignore` 与本地 `pre-commit` 钩子双重隔离，**不会提交或上传至本仓库**。
