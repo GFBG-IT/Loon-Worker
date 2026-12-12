@@ -1,6 +1,6 @@
-# 自定义直连与 BT/PT 规则
-# RuleCount: 222
-# Updated: 2026-12-10
+# 自定义直连、高优防误代理直连与 BT/PT 规则（已与可莉直连集安全去重）
+# RuleCount: 170
+# Updated: 2026-12-12
 
 # 1. 操作系统 & 网络连接检测
 DOMAIN-SUFFIX,dns.msftncsi.com
@@ -20,13 +20,10 @@ DOMAIN-SUFFIX,jsdelivr.net
 DOMAIN-SUFFIX,esm.sh
 DOMAIN-SUFFIX,alivod.com
 DOMAIN-SUFFIX,cdn-go.net
-DOMAIN-SUFFIX,qcloud.com
 DOMAIN-SUFFIX,hwcdn.net
 DOMAIN-SUFFIX,cncssr.com
 # 5. 国内关键互联网服务 & 企业官网
 DOMAIN-SUFFIX,tclai.top
-DOMAIN-SUFFIX,bstatic.com
-DOMAIN-SUFFIX,mi.com
 # 6. IP 查询 & 网络诊断
 DOMAIN-SUFFIX,ifconfig.com
 DOMAIN-SUFFIX,ip-api.com
@@ -41,9 +38,6 @@ DOMAIN-SUFFIX,ipsb.net
 DOMAIN-SUFFIX,test-ipv6.com
 DOMAIN-SUFFIX,speedtest.net
 # 7. 其他可信服务（证书、通信、设备等）
-DOMAIN-SUFFIX,blackberry.com
-DOMAIN-SUFFIX,alcatel-home.com
-DOMAIN-SUFFIX,alcatelmobile.com
 DOMAIN-SUFFIX,letsencrypt.org
 DOMAIN-SUFFIX,lencr.org
 DOMAIN-SUFFIX,sectigo.com
@@ -65,10 +59,7 @@ DOMAIN-SUFFIX,ntp-sz.chl.la
 DOMAIN-SUFFIX,asus.com
 DOMAIN-SUFFIX,tp-link.com
 # 11.常用APP
-DOMAIN-SUFFIX,qianjiapp.com
 DOMAIN-SUFFIX,qianji.app
-DOMAIN-SUFFIX,xxoojoke.com
-DOMAIN-SUFFIX,qianjibillimage.kodo-accelerate.cn-south-1.qiniucs.com
 DOMAIN,api.day.app
 DOMAIN-SUFFIX,bitwarden.com
 # 12.自定义地址
@@ -120,7 +111,6 @@ DOMAIN-SUFFIX,marriott.com
 DOMAIN-SUFFIX,inauth.com
 DOMAIN-SUFFIX,bazaarvoice.com
 DOMAIN-SUFFIX,mapbox.com
-DOMAIN-SUFFIX,mapbox.cn
 DOMAIN-SUFFIX,notion.so
 DOMAIN,api.pass2u.net
 DOMAIN,apple-relay.fastly-edge.com
@@ -180,7 +170,6 @@ DOMAIN-SUFFIX,ilovelemonhd.me
 DOMAIN-SUFFIX,lemonhd.club
 DOMAIN-SUFFIX,lemonhd.net
 DOMAIN-SUFFIX,lemonhd.org
-DOMAIN-SUFFIX,hdcmct.org
 DOMAIN-SUFFIX,hdsky.me
 DOMAIN-SUFFIX,pt.upxin.net
 DOMAIN-SUFFIX,pt.0ff.cc
@@ -191,51 +180,11 @@ DOMAIN-SUFFIX,skyeysnow.com
 DOMAIN-SUFFIX,m-team.io
 DOMAIN-SUFFIX,dmhy.best
 DOMAIN-SUFFIX,dmhy.org
-DOMAIN-SUFFIX,52pt.site
-DOMAIN-SUFFIX,animebytes.tv
-DOMAIN-SUFFIX,beitai.pt
-DOMAIN-SUFFIX,beyond-hd.me
-DOMAIN-SUFFIX,bibliotik.me
-DOMAIN-SUFFIX,bitpt.cn
-DOMAIN-SUFFIX,broadcasthe.net
-DOMAIN-SUFFIX,bt.byr.cn
-DOMAIN-SUFFIX,ccfbits.org
-DOMAIN-SUFFIX,cinemaz.to
-DOMAIN-SUFFIX,eastgame.org
-DOMAIN-SUFFIX,et8.org
-DOMAIN-SUFFIX,exoticaz.to
-DOMAIN-SUFFIX,filelist.io
-DOMAIN-SUFFIX,gazellegames.net
-DOMAIN-SUFFIX,hdarea.club
-DOMAIN-SUFFIX,hdatmos.club
-DOMAIN-SUFFIX,hdbits.org
-DOMAIN-SUFFIX,hdchina.org
-DOMAIN-SUFFIX,hdcity.city
-DOMAIN-SUFFIX,hddolby.com
-DOMAIN-SUFFIX,hdfans.org
-DOMAIN-SUFFIX,hdtime.org
-DOMAIN-SUFFIX,jpopsuki.eu
-DOMAIN-SUFFIX,kufei.com
-DOMAIN-SUFFIX,m-team.cc
-DOMAIN-SUFFIX,mt.cc
-DOMAIN-SUFFIX,myanonamouse.net
-DOMAIN-SUFFIX,nebulance.io
-DOMAIN-SUFFIX,nexushd.org
-DOMAIN-SUFFIX,nicept.net
-DOMAIN-SUFFIX,open.cd
-DOMAIN-SUFFIX,orpheus.network
-DOMAIN-SUFFIX,passthepopcorn.me
-DOMAIN-SUFFIX,privatehd.to
-DOMAIN-SUFFIX,pt.btschool.club
-DOMAIN-SUFFIX,pt.eastgame.org
-DOMAIN-SUFFIX,pt.hd4fans.org
-DOMAIN-SUFFIX,pt.hdupt.com
-DOMAIN-SUFFIX,pt.soulvoice.club
-DOMAIN-SUFFIX,pthome.net
-DOMAIN-SUFFIX,ptsbao.club
-DOMAIN-SUFFIX,skyey2.com
-DOMAIN-SUFFIX,tjupt.org
-DOMAIN-SUFFIX,ubits.club
-DOMAIN-SUFFIX,uhdbits.org
+# AWS 中国区 DNS 通配符
+DOMAIN-WILDCARD,*.awsdns-cn-??.biz
+DOMAIN-WILDCARD,*.awsdns-cn-??.com
+DOMAIN-WILDCARD,*.awsdns-cn-??.net
+DOMAIN-WILDCARD,*.awsdns-cn-??.top
+DOMAIN-WILDCARD,*.awsdns-cn-??.cn
 # FakeIP 防回环
 IP-CIDR,28.0.0.1/8,no-resolve

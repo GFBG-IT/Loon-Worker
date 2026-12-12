@@ -1,5 +1,5 @@
 # GeoIP 中国大陆直连兜底规则（大写 CN 匹配标准 MMDB iso_code，挂载于 [Remote Rule] 末尾）
 # RuleCount: 1
-# Updated: 2026-12-09
+# Updated: 2026-12-12
 
 GEOIP,CN

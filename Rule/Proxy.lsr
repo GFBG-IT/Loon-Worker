@@ -1,9 +1,8 @@
-# 自定义代理规则
-# RuleCount: 60
-# Updated: 2026-12-10
+# 自定义代理与 Apple 海外受限代理规则（已与可莉 Proxy.lsr 去重）
+# RuleCount: 77
+# Updated: 2026-12-12
 
 # 常用站点
-DOMAIN-SUFFIX,jable.tv
 DOMAIN-SUFFIX,javtape.net
 DOMAIN-SUFFIX,18hlw.com
 DOMAIN-SUFFIX,heiliao.com
@@ -21,27 +20,21 @@ DOMAIN-SUFFIX,cz4k.com
 DOMAIN-SUFFIX,hstream.moe
 DOMAIN-SUFFIX,user.one
 DOMAIN-SUFFIX,supjav.blog
-DOMAIN-SUFFIX,supjav.com
 DOMAIN-SUFFIX,supremejav.com
 DOMAIN-SUFFIX,girigirilove.icu
 DOMAIN-SUFFIX,native.guazi
 DOMAIN-SUFFIX,cilixiong.cc
-DOMAIN-SUFFIX,rou.video
 DOMAIN-SUFFIX,heitaodj.com
 # immortalwrt
 DOMAIN-SUFFIX,immortalwrt.org
 # 自定义
 DOMAIN-SUFFIX,masuit.net
 DOMAIN-SUFFIX,ldqk.xyz
-DOMAIN-SUFFIX,skk.moe
 DOMAIN-SUFFIX,bookfere.com
 DOMAIN-SUFFIX,station-drivers.com
-DOMAIN-SUFFIX,wallhaven.cc
 DOMAIN-SUFFIX,mgate.xyz
 DOMAIN-SUFFIX,argsment.com
 DOMAIN-SUFFIX,sms-activate.io
-DOMAIN-SUFFIX,nikkinikki.pages.dev
-DOMAIN-SUFFIX,momomomo.pages.dev
 DOMAIN-SUFFIX,blog.suysker.xyz
 DOMAIN-SUFFIX,qichiyu.com
 DOMAIN-SUFFIX,anti-ad.net
@@ -67,3 +60,30 @@ DOMAIN-SUFFIX,megaad.nz
 DOMAIN-SUFFIX,megapay.nz
 DOMAIN-SUFFIX,megas4.com
 DOMAIN-SUFFIX,transfer.it
+# Tailscale 控制面与网页登录
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.io
+# Apple 海外受限服务（需置于 Apple.lsr 之前，保留大陆 CDN 高速直连）
+DOMAIN,tv.apple.com
+DOMAIN,tv.applemusic.com
+DOMAIN,hls-svod.itunes.apple.com
+DOMAIN,hls.itunes.apple.com
+DOMAIN,hls-amt.itunes.apple.com
+DOMAIN-SUFFIX,apple.news
+DOMAIN,news-assets.apple.com
+DOMAIN,news-client.apple.com
+DOMAIN,news-edge.apple.com
+DOMAIN,news-events.apple.com
+DOMAIN,books.itunes.apple.com
+DOMAIN,api-glb-sea.smoot.apple.com
+DOMAIN,apple.comscoreresearch.com
+DOMAIN,blobstore.apple.com
+DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN-SUFFIX,appsto.re
+# iCloud Private Relay（补齐可莉 iCloudPrivateRelay.lsr 全量域名）
+DOMAIN,mask.icloud.com
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask-h2.icloud.com
+DOMAIN,mask.apple-dns.net
+DOMAIN,mask-api.fe.apple-dns.net
+DOMAIN,mask-t.apple-dns.net

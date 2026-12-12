@@ -1,27 +1,28 @@
-# Loon 分流规则与脚本/插件仓库（Loon-Worker）
+# Loon 分流规则与 DNS/CDN 加速仓库（Loon-Worker）
 
-本仓库文件与 OpenWrt 旁路由（PassWall2 + OxiDNS）分流及 DNS/CDN 加速逻辑对齐，遵循 [Loon 官方规范](https://nsloon.app/)。
+本仓库提供面向 [Loon](https://nsloon.app/) 的精简分流规则集与纯 DNS/CDN 加速插件，与可莉 [ShuntRules](https://github.com/luestr/ShuntRules) 协同使用并完成去重与防误杀优化。
 
 ## 目录结构
 
-- `Rule/`：Loon 远程分流规则集（`.lsr`）
-- `Script/`：Loon 插件与脚本（`.lpx` / `.js`）
+- `Rule/`：Loon 远程分流规则集（`.lsr`，按策略组与优先级精确合并）
+- `Script/`：Loon 纯 DNS/CDN 加速插件（`.lpx`，不含分流规则）
 
 ## 文件清单（`GFBG-IT/Loon-Worker`）
 
-| 路径 | 用途 | 说明 |
+| 路径 | 推荐策略 | 说明 |
 |---|---|---|
-| `Script/DNS_CDN_Acceleration.lpx` | DNS & CDN 加速插件 | Apple/Microsoft 国内 CDN 阿里+腾讯竞速、iOS 下载加速、局域网走系统 DNS、置顶防误杀直连放行（`pin=true`） |
-| `Rule/PassWall2_Reject.lsr` | 拦截规则（策略 `AdGuard`） | PCDN / 追踪拦截，不含 geosite 广告；已剔除与 `Block_HTTPDNS` / `BlockAdvertisers` / `Remove_ads_by_keli` 及白名单冲突项，含异常测试 IP 拦截 |
-| `Rule/PassWall2_Hijacking.lsr` | 劫持与假软拦截（策略 `AdGuard`） | 运营商劫持与恶意假软件域名拦截（已剔除过时公有云 IP-CIDR 防误杀） |
-| `Rule/PassWall2_Google_AI.lsr` | Google AI & 服务补充（策略 `Google`） | Gemini / AI Studio / NotebookLM / Jules / Antigravity / Vertex AI + `pki.goog` / Google FCM + 仅 `8.8.8.8`/`8.8.4.4`（不含 `geoip:google` 防 GCP 误劫持） |
-| `Rule/PassWall2_AI_Extra.lsr` | AI 补充代理（策略 `AI`） | Microsoft Copilot / Bing AI（优先于 Microsoft 直连）、Cursor / Windsurf / Zed / OpenCode / JetBrains AI、OpenRouter / Grok / Groq / Poe / Meta AI 等 |
-| `Rule/PassWall2_GitHub_Dev.lsr` | 开发平台代理（策略 `GitHub`） | GitLab / Docker / npm / Homebrew / Rust / `ghcr.io`（Go 官方域名已归入 Google 规则） |
-| `Rule/PassWall2_Proxy_Custom.lsr` | 自定义代理（策略 `Proxy`） | PassWall2 `Proxy_Custom` + 原 `Break_Proxy.list` + 网盘补充 + 本地迁入拓展规则（YouPlay / Honeygain / Amiao / RC Backup / Tailwind） |
-| `Rule/PassWall2_Apple_Proxy.lsr` | Apple 海外代理（策略 `Proxy`） | Apple TV / News / Books / iCloud Private Relay 等区域受限或专用中继域名 |
-| `Rule/PassWall2_Direct_Custom.lsr` | 自定义直连（策略 `DIRECT`） | PassWall2 `Direct_Custom` + 原 `Break_Direct.list`（IHG/Marriott/Mapbox 等）+ 全量 BT/PT 站点 + UDP 端口直连 + FakeIP 防回环 |
-| `Rule/PassWall2_CN_Services.lsr` | `@cn` 服务直连（策略 `DIRECT`） | `category-dev-cn` / `amazon@cn` / `category-cas@cn`（已移除空标签 `epicgames@cn`，修复通配符语法） |
-| `Rule/GeoIP_CN.lsr` | GeoIP 中国直连兜底（策略 `DIRECT`） | `GEOIP,CN`，挂载于 `[Remote Rule]` 末尾 |
+| `Script/DNS_CDN_Acceleration.lpx` | —（纯 `[Host]` 插件） | Apple/Microsoft 国内 CDN 阿里+腾讯双上游竞速、iOS 下载加速、政务教育网及局域网/路由器域名解析优化（不含任何 `[Rule]`，无需 `pin=true`） |
+| `Rule/Reject.lsr` | `AdGuard` | PCDN / 追踪 / 运营商劫持与假软件域名拦截（已剔除过时公有云 IP-CIDR 及与可莉去广告插件重复项，补充 HTTPDNS 规则与异常 IP 拦截） |
+| `Rule/Google.lsr` | `Google` | Google AI（Gemini / AI Studio / NotebookLM / Jules / Antigravity / Vertex AI）、`pki.goog`、`amp.akamaized.net` 及 `8.8.8.8`/`8.8.4.4`（需置于 `AI.lsr` 之前，配合 `GoogleFCM.lsr` 与 `Google.lsr` 使用） |
+| `Rule/AI.lsr` | `AI` | AI 补充代理规则（Cursor / Windsurf / Codeium / JetBrains AI / Copilot 补集 / Dify / Cloudflare AI Gateway / 创作工具等，已剔除可莉 `AI.lsr` 已收录项） |
+| `Rule/Dev.lsr` | `GitHub` | 开发平台补集（GitLab Pages / Docker R2 & S3 / Homebrew / Rust，配合可莉 `GitHub.lsr`、`GitLab.lsr`、`Docker.lsr` 使用） |
+| `Rule/Proxy.lsr` | `Proxy` | 自定义代理、Apple 海外受限服务与全量 iCloud Private Relay、Tailscale 控制面/登录域名、网盘补集（需置于 `Apple.lsr` 之前，已与可莉 `Proxy.lsr` 去重） |
+| `Rule/Direct.lsr` | `DIRECT` | 高优防误代理直连、自定义直连、AWS 中国区 DNS 通配符、BT/PT 站点、UDP 直连端口与 FakeIP 防回环（需置于 `Proxy.lsr` 之前，已与可莉直连集安全去重；不含 `ts.net` 以兼容 Loon 原生 Tailscale 节点） |
+| `Rule/GeoIP_CN.lsr` | `DIRECT` | 中国大陆 GeoIP 兜底规则（`GEOIP,CN`，挂载于 `[Remote Rule]` 末尾） |
 
-> - 原 `Break_Direct.list`、`Break_Proxy.list`、`Break_Reject.list`、`GEOIP.lsr` 均已融合或替代，主配置不再单独引用。
-> - 本地主配置 `*.lcf`（含订阅链接、私有机场/节点防回环、家庭 DDNS 与 MITM 证书）已由 `.gitignore` 严格隔离在本地，**不会提交或上传至本仓库**。
+## 推荐搭配的可莉 ShuntRules
+
+- **专项代理**：`TikTok.lsr`、`AI.lsr`、`TestFlight.lsr`、`OneDrive.lsr`、`Dropbox.lsr`、`MEGA.lsr`、`GitHub.lsr`、`GitLab.lsr`、`Docker.lsr`、`YouTube.lsr`、`GlobalMedia.lsr`、`Telegram.lsr`、`GoogleFCM.lsr`、`Google.lsr`、`Proxy.lsr`
+- **国内与基础服务直连**：`DouYin.lsr`、`Apple.lsr`、`SteamCN.lsr`、`GlobalSign.lsr`、`NTPService.lsr`、`Microsoft.lsr`、`ChinaMaxNoIP.lsr`、`Direct.lsr`、`Lan.lsr`
+
+> 本地主配置 `*.lcf`（含订阅链接、私有节点/DDNS、Tailnet 域名与 MITM 证书）已由 `.gitignore` 与本地 `pre-commit` 钩子双重隔离，**不会提交或上传至本仓库**。

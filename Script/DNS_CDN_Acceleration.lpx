@@ -1,10 +1,10 @@
 #!name = DNS & CDN 加速
-#!desc = 对齐 PassWall2 + OxiDNS 一致性架构：默认国内直走全局加密 DNS，全量 Google 走代理，Apple/Microsoft 国内 CDN 阿里+腾讯双上游竞速，局域网走系统 DNS，并置顶放行广告规则防误杀域名
+#!desc = Apple/Microsoft 国内 CDN 阿里+腾讯双上游竞速（防海外漂移）、iOS 下载加速、政务教育网与局域网/路由器域名解析优化（纯 DNS Host 插件，不含分流规则）
 #!author = GFBG-IT
 #!homepage = https://github.com/GFBG-IT/Loon-Worker
 #!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Server.png
 #!loon_version = 3.5.3(1021)
-#!date = 2026-12-10
+#!date = 2026-12-12
 #!tag = DNS, CDN
 #!type = normal
 
@@ -78,11 +78,3 @@ tendawifi.com = server:system
 zte.home = server:system
 hiwifi.com = server:system
 hotspot.cslwifi.com = server:system
-
-[Rule]
-# > 广告规则防误杀直连放行（与 OxiDNS ad_rules @@ 例外对齐，配合 pin=true 优先于去广告插件）
-DOMAIN-SUFFIX,siteintercept.qualtrics.com,DIRECT
-DOMAIN-SUFFIX,us-east-1.prod.service.minerva.devices.a2z.com,DIRECT
-DOMAIN,events.mapbox.com,DIRECT
-DOMAIN,checkip.amazonaws.com,DIRECT
-DOMAIN,cactus.jd.com,DIRECT

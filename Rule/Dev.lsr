@@ -1,0 +1,18 @@
+# 开发平台补充代理规则（配合可莉 GitHub / GitLab / Docker 规则使用）
+# RuleCount: 10
+# Updated: 2026-12-12
+
+# > GitLab Pages
+DOMAIN-SUFFIX,gitlab.io
+# > Docker 存储补充
+DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
+DOMAIN,docker-pinata-support.s3.amazonaws.com
+DOMAIN-SUFFIX,dockerstatic.com
+# > Homebrew
+DOMAIN,homebrew.bintray.com
+DOMAIN-SUFFIX,brew.sh
+# > Rust
+DOMAIN-SUFFIX,rust-lang.org
+DOMAIN-SUFFIX,rustup.rs
+DOMAIN-SUFFIX,crates.io
+DOMAIN-SUFFIX,docs.rs
