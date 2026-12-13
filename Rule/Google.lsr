@@ -1,43 +1,8 @@
-# Google AI 与服务补充规则（需置于 AI 规则之前以分流至 Google 策略组）
-# RuleCount: 35
-# Updated: 2026-12-12
+# Google 非 AI 服务补充规则（Google AI 已归入 AI 策略组；不含广域 GCP IP）
+# RuleCount: 3
+# Updated: 2026-12-13
 
-# > Gemini / AI Studio / NotebookLM / Jules / DeepMind
-DOMAIN,ai.google.dev
-DOMAIN,aida.googleapis.com
-DOMAIN,aicode.googleapis.com
-DOMAIN,aisandbox-pa.googleapis.com
-DOMAIN,aistudio.google.com
-DOMAIN,alkalicore-pa.clients6.google.com
-DOMAIN,alkalimakersuite-pa.clients6.google.com
-DOMAIN,bard.google.com
-DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,g.ai
-DOMAIN,geller-pa.googleapis.com
-DOMAIN-SUFFIX,gemini.google
-DOMAIN,gemini.google.com
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN,generativelanguage.googleapis.com
-DOMAIN-SUFFIX,jules.google
-DOMAIN,jules.google.com
-DOMAIN-SUFFIX,labs.google
-DOMAIN,makersuite.google.com
-DOMAIN-SUFFIX,notebooklm.google
-DOMAIN,notebooklm.google.com
-DOMAIN,proactivebackend-pa.googleapis.com
-DOMAIN,robinfrontend-pa.googleapis.com
-DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
-# > Google Antigravity
-DOMAIN-SUFFIX,antigravity.google
-DOMAIN-SUFFIX,antigravity-unleash.goog
-DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
-DOMAIN,daily-cloudcode-pa.googleapis.com
-AND,((DOMAIN-KEYWORD,antigravity-auto-updater-),(DOMAIN-SUFFIX,run.app))
-# > Vertex AI
-DOMAIN,aiplatform.googleapis.com
-# > Google Trust Services / AMP / Public DNS（仅保留 8.8.8.8 / 8.8.4.4，不含广域 GCP IP）
-DOMAIN-SUFFIX,pki.goog
+# > Google AMP / Public DNS
 DOMAIN,amp.akamaized.net
 IP-CIDR,8.8.8.8/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve

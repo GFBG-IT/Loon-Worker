@@ -1,6 +1,6 @@
 # PCDN / 追踪 / 运营商劫持拦截规则（已与可莉去广告插件去重）
-# RuleCount: 515
-# Updated: 2026-12-12
+# RuleCount: 513
+# Updated: 2026-12-13
 
 # 1. 网心科技 / 迅雷系
 DOMAIN-SUFFIX,onethingpcs.com
@@ -302,8 +302,6 @@ DOMAIN-SUFFIX,cm.bilibili.com
 DOMAIN-SUFFIX,adstats.tencentmusic.com
 DOMAIN-SUFFIX,e.dtscout.com
 DOMAIN-SUFFIX,track.uc.cn
-DOMAIN-SUFFIX,gvt2.com
-DOMAIN-SUFFIX,gvt3.com
 DOMAIN-SUFFIX,puds.ucweb.com
 DOMAIN-SUFFIX,report.huatuo.qq.com
 DOMAIN-SUFFIX,api.ad.intl.xiaomi.com

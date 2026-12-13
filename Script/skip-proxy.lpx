@@ -1,0 +1,46 @@
+#!name = 跳过代理检测
+#!desc = 绕过部分 iOS 应用（银行、政务、运营商、出行等）的代理与 Fake-IP 检测，补充运营商一键登录真实 IP 与不可 MitM 域名排除，不影响正常分流与去广告
+#!author = GFBG-IT
+#!homepage = https://github.com/GFBG-IT/Loon-Worker
+#!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png
+#!system = iOS, iPadOS, macOS
+#!loon_version = 3.5.0(969)
+#!date = 2026-12-12
+#!tag = 系统, 代理检测
+#!type = normal
+
+[General]
+# > 跳过 HTTP Proxy 代理检测（合并 mieqq / Tartarus2014 / jkyin 并补充安全直连探测域名）
+# 注意：刻意未收录 www.google.com（成都公积金）及 *.baidu.com / *.10086.cn 等宽泛通配符，以免影响正常代理分流或移动云盘等去广告插件
+# www.baidu.com：网上国网、多看阅读、顺丰金融、广东农信、丰云行、中国银行缤纷生活、通信行程卡、趣智校园、趣听音乐、光大手机银行、掌上12333、沃视频
+# www.163.com：交管 12123
+# yunbusiness.ccb.com：建行生活
+# www.abchina.com.cn：中国农业银行
+# login-service.mobile-bank.psbc.com, mobile-bank.psbc.com：中国邮政储蓄银行
+# wxh.wo.cn：中国联通沃小号
+# id6.me：中国电信天翼账号一键登录
+# gate.lagou.com：拉勾招聘
+# www.shanbay.com：扇贝单词消息中心
+# gmcc.net, 10086.cn：中国移动广东（精确域名，避免影响移动云盘等子域）
+# passenger.t3go.cn：T3 出行
+# captive.apple.com：Apple 公共 Wi-Fi 强制门户认证检测
+# e.crashlytics.com：Firebase Crashlytics 崩溃日志上报
+skip-proxy = www.baidu.com, www.163.com, yunbusiness.ccb.com, www.abchina.com.cn, login-service.mobile-bank.psbc.com, mobile-bank.psbc.com, wxh.wo.cn, id6.me, gate.lagou.com, www.shanbay.com, gmcc.net, 10086.cn, passenger.t3go.cn, captive.apple.com, e.crashlytics.com
+
+# > 强制返回真实 IP（绕过 Fake-IP 检测，保障运营商本机号码一键登录、安全控件与游戏更新正常）
+# id6.me, open.e.189.cn：中国电信天翼账号一键登录
+# *.cmpassport.com：中国移动本机号码一键登录 / 统一认证
+# mdn.open.wo.cn, opencloud.wostore.cn, *.wosms.cn, hmrz.wo.cn, id.mail.wo.cn, nishub1.10010.com, enrichgw.10010.com：中国联通本机号码一键登录 / 网关认证
+# *.10099.com.cn：中国广电一键登录与认证服务（覆盖 easy-login.10099.com.cn）
+# *.jegotrip.com.cn：中国移动无忧行认证
+# *.microdone.cn：微通新成安全控件 / 银行密码控件认证
+# *-update.xoyocdn.com：剑网三无界更新服
+real-ip = id6.me, open.e.189.cn, *.cmpassport.com, mdn.open.wo.cn, opencloud.wostore.cn, *.wosms.cn, hmrz.wo.cn, id.mail.wo.cn, nishub1.10010.com, enrichgw.10010.com, *.10099.com.cn, *.jegotrip.com.cn, *.microdone.cn, *-update.xoyocdn.com
+
+[Rule]
+# 中国农业银行代理/风险探测接口拦截
+DOMAIN, msmp.abchina.com.cn, REJECT
+
+[MitM]
+# 排除 SSL Pinning 域名，防止被宽泛 Apple MitM 规则打断连接
+hostname = -testflight.apple.com
