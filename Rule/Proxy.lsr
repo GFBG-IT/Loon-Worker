@@ -1,6 +1,6 @@
 # 自定义代理与 Apple 海外受限代理规则（已与可莉 Proxy.lsr 去重）
-# RuleCount: 77
-# Updated: 2026-12-12
+# RuleCount: 80
+# Updated: 2026-12-15
 
 # 常用站点
 DOMAIN-SUFFIX,javtape.net
@@ -51,6 +51,10 @@ DOMAIN-SUFFIX,amiao.app
 DOMAIN-SUFFIX,rc-backup.com
 DOMAIN-SUFFIX,tailwindcss.com
 DOMAIN-SUFFIX,tailwindui.com
+# 边界代理纠偏
+DOMAIN,cdn.jsdelivr.net
+DOMAIN,cdn.cloudflare.steamstatic.com
+DOMAIN-SUFFIX,notion.so
 # 网盘补充
 DOMAIN-SUFFIX,dash.ai
 DOMAIN-SUFFIX,docsend.com

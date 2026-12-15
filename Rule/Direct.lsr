@@ -1,6 +1,6 @@
 # 自定义直连、高优防误代理直连与 BT/PT 规则（已与可莉直连集安全去重）
-# RuleCount: 170
-# Updated: 2026-12-12
+# RuleCount: 169
+# Updated: 2026-12-15
 
 # 1. 操作系统 & 网络连接检测
 DOMAIN-SUFFIX,dns.msftncsi.com
@@ -111,7 +111,6 @@ DOMAIN-SUFFIX,marriott.com
 DOMAIN-SUFFIX,inauth.com
 DOMAIN-SUFFIX,bazaarvoice.com
 DOMAIN-SUFFIX,mapbox.com
-DOMAIN-SUFFIX,notion.so
 DOMAIN,api.pass2u.net
 DOMAIN,apple-relay.fastly-edge.com
 # BT / PT 站点直连

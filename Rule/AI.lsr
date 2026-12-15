@@ -1,6 +1,6 @@
 # AI 补充代理规则（含 Google AI 子域补集，已剔除可莉 AI.lsr 已收录项）
-# RuleCount: 22
-# Updated: 2026-12-13
+# RuleCount: 24
+# Updated: 2026-12-15
 
 # > Google AI 补充（补齐可莉 AI.lsr 仅精确匹配主域的子域名及 g.ai）
 DOMAIN-SUFFIX,deepmind.com
@@ -11,6 +11,8 @@ DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,notebooklm.google
+DOMAIN,aiplatform.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 # > Microsoft Copilot / Bing AI 补充（优先于 Microsoft 直连）
 DOMAIN-SUFFIX,copilot.cloud.microsoft
 DOMAIN-SUFFIX,edgeservices.bing.com

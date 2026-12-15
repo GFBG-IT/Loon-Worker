@@ -1,6 +1,6 @@
 # PCDN / 追踪 / 运营商劫持拦截规则（已与可莉去广告插件去重）
-# RuleCount: 513
-# Updated: 2026-12-13
+# RuleCount: 485
+# Updated: 2026-12-15
 
 # 1. 网心科技 / 迅雷系
 DOMAIN-SUFFIX,onethingpcs.com
@@ -67,9 +67,7 @@ DOMAIN-SUFFIX,iwan-s.video.qq.com
 DOMAIN-SUFFIX,trackercdn.kugou.com
 DOMAIN-SUFFIX,mobiletrackercdn.kugou.com
 DOMAIN-SUFFIX,d.kugou.com
-DOMAIN-SUFFIX,isure6.stream.qqmusic.qq.com
 # 3. 阿里系
-DOMAIN-SUFFIX,acs.youku.com
 DOMAIN-SUFFIX,p2p.youku.com
 DOMAIN-SUFFIX,pcdn-ali.youku.com
 DOMAIN-SUFFIX,pcdn.youku.com
@@ -80,15 +78,12 @@ DOMAIN-WILDCARD,*pcdn*.youku.com
 DOMAIN-SUFFIX,pcdn.quark.cn
 DOMAIN-SUFFIX,tanx.com
 DOMAIN-SUFFIX,atm.youku.com
-DOMAIN-SUFFIX,mobgslb.tbcache.com
 DOMAIN-SUFFIX,antpcdn.com
 DOMAIN-SUFFIX,jomoxc.com
 DOMAIN-SUFFIX,pcdn.aliyuncs.com
 DOMAIN-SUFFIX,p2p.alikunlun.com
 # 4. 字节跳动系
 DOMAIN-SUFFIX,pcdn.volcvideo.com
-DOMAIN-SUFFIX,ib.snssdk.com
-DOMAIN-SUFFIX,is.snssdk.com
 DOMAIN-SUFFIX,p2p.snssdk.com
 DOMAIN-SUFFIX,pcdn.douyinpic.com
 DOMAIN-SUFFIX,pcdn.byteimg.com
@@ -97,7 +92,6 @@ DOMAIN-SUFFIX,pcdn.douyinvod.com
 DOMAIN-SUFFIX,p2p.douyinvod.com
 DOMAIN-SUFFIX,vcloud-p2p.volcvideo.com
 # 5. 百度系
-DOMAIN-SUFFIX,d.pcs.baidu.com
 DOMAIN-SUFFIX,p2p.baidupcs.com
 DOMAIN-SUFFIX,pcdn-query.baidu.com
 DOMAIN-SUFFIX,dcdn.baidu.com
@@ -170,13 +164,9 @@ DOMAIN-SUFFIX,p2plog.xiaomi.com
 DOMAIN-SUFFIX,pcdn.ksyun.com
 DOMAIN-SUFFIX,pcth-cdn.ksyun.com
 DOMAIN-SUFFIX,td.ksyun.com
-DOMAIN-SUFFIX,ksyungslb.com
 DOMAIN-SUFFIX,log.qiniuapi.com
 DOMAIN-SUFFIX,qiniupcdn.com
 # 13. 独立 PCDN 厂商（盒子/共享带宽/边缘计算）
-DOMAIN-SUFFIX,bsccdn.net
-DOMAIN-SUFFIX,bsclink.cn
-DOMAIN-SUFFIX,bsgslb.cn
 DOMAIN-SUFFIX,gjfzpt.cn
 DOMAIN-SUFFIX,ietheivaicai.com
 DOMAIN-SUFFIX,jomodns.cn
@@ -194,15 +184,9 @@ DOMAIN-SUFFIX,yfp2p.net
 DOMAIN-SUFFIX,ws-p2p.com
 DOMAIN-SUFFIX,ppio.cloud
 DOMAIN-SUFFIX,yfcdn.net
-DOMAIN-SUFFIX,smtcdns.com
-DOMAIN-SUFFIX,smtcdns.net
 DOMAIN-SUFFIX,tfogc.com
 DOMAIN-SUFFIX,cfogc.com
-DOMAIN-SUFFIX,cdntips.net
-DOMAIN-SUFFIX,ndcimgs.com
 DOMAIN-SUFFIX,jspcdn.cn
-DOMAIN-SUFFIX,ctcdn.com.cn
-DOMAIN-SUFFIX,bdcgslb.com
 DOMAIN-SUFFIX,bvgtm.com
 DOMAIN-SUFFIX,vegsbl.com
 DOMAIN-SUFFIX,qrstuvwxyzab.com
@@ -247,9 +231,7 @@ DOMAIN-SUFFIX,p2p.tracker.tv.sohu.com
 # 15. 其他厂商
 DOMAIN-SUFFIX,pcdn.360.cn
 DOMAIN-SUFFIX,p2p.wanmei.com
-DOMAIN-SUFFIX,hpplay.cn
 # 16. 广告与用户行为追踪
-DOMAIN-SUFFIX,gepush.com
 DOMAIN-SUFFIX,cnzz.com
 DOMAIN-SUFFIX,admaster.com.cn
 DOMAIN-SUFFIX,webterren.com
@@ -277,7 +259,6 @@ DOMAIN-SUFFIX,typdm.tydevice.com
 DOMAIN-SUFFIX,dmrtb.com
 DOMAIN-SUFFIX,aiclk.com
 DOMAIN-SUFFIX,mmstat.com
-DOMAIN-SUFFIX,ynuf.aliapp.org
 DOMAIN-SUFFIX,xdrig.com
 DOMAIN-SUFFIX,cpatrk.net
 DOMAIN-SUFFIX,default.exp-tas.com
@@ -286,10 +267,8 @@ DOMAIN-SUFFIX,magellan.alimama.com
 DOMAIN-SUFFIX,easytomessage.com
 DOMAIN-SUFFIX,px.effirst.com
 DOMAIN-SUFFIX,trace.rtbasia.com
-DOMAIN-SUFFIX,fp-it.fengkongcloud.com
 DOMAIN-SUFFIX,irs03.com
 DOMAIN-SUFFIX,static.cloudflareinsights.com
-DOMAIN-SUFFIX,iili.io
 DOMAIN-SUFFIX,e-eu.customeriomail.com
 DOMAIN-SUFFIX,www.googletagservices.com
 DOMAIN-SUFFIX,cdn.tapioni.com
@@ -325,7 +304,6 @@ DOMAIN-SUFFIX,ad.tencentmusic.com
 DOMAIN-SUFFIX,adv.sec.miui.com
 DOMAIN-SUFFIX,pingma.qq.com
 DOMAIN-SUFFIX,pv.sohu.com
-DOMAIN-SUFFIX,log3-misc-lf.amemv.com
 DOMAIN-SUFFIX,api.tw06.xlmc.sec.miui.com
 DOMAIN-SUFFIX,ott.da.mgtv.com
 DOMAIN-SUFFIX,ott2.da.mgtv.com
@@ -335,16 +313,11 @@ DOMAIN,hub5idx.v6.shub.sandai.net
 DOMAIN,hub5emu.v6.shub.sandai.net
 DOMAIN,hub5btmain.v6.shub.sandai.net
 DOMAIN-SUFFIX,jddebug.com
-DOMAIN-SUFFIX,jpush-ipv6.cn
 DOMAIN,lng.xiaohongshu.com
 DOMAIN,apm-native.xiaohongshu.com
 DOMAIN,spider-tracker.xiaohongshu.com
 DOMAIN,t2.xiaohongshu.com
 DOMAIN,th.pinduoduo.com
-DOMAIN,log0-misc-lf.amemv.com
-DOMAIN,log5-misc-lf.amemv.com
-DOMAIN,logbk.amemv.com
-DOMAIN,rtlog3-applog-lf.amemv.com
 DOMAIN,yk-ssp-ad.cp31.ott.cibntv.net
 DOMAIN,ykad-data.cp31.ott.cibntv.net
 DOMAIN,analytics.appdome.com
@@ -493,7 +466,6 @@ DOMAIN-SUFFIX,mkitgfs.com
 DOMAIN-SUFFIX,mlnbike.com
 DOMAIN-SUFFIX,mobjump.com
 DOMAIN-SUFFIX,mycleanmymac.com
-DOMAIN-SUFFIX,newapi.com
 DOMAIN-SUFFIX,officesoftcn.com
 DOMAIN-SUFFIX,overturechina.com
 DOMAIN-SUFFIX,photozoomchina.com
