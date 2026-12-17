@@ -13,7 +13,7 @@
 |---|---|---|
 | `Script/DNS_CDN_Acceleration.lpx` | —（纯 `[Host]` 插件） | Apple/Microsoft 国内 CDN 阿里+腾讯双上游竞速、iOS 下载加速、政务教育网及局域网/路由器域名解析优化（不含任何 `[Rule]`，无需 `pin=true`） |
 | `Script/skip-proxy.lpx` | —（`[General]` + `[Rule]` + `[MitM]` 插件） | 绕过部分 iOS 应用代理/Fake-IP 检测、补充运营商一键登录真实 IP、拦截农行检测域名（`msmp.abchina.com.cn`）并排除 TestFlight MitM |
-| `Rule/Reject.lsr` | `AdGuard` | PCDN / 追踪 / 运营商劫持与假软件域名拦截（已剔除过时公有云 IP-CIDR 及与可莉去广告插件重复项，补充 HTTPDNS 规则与异常 IP 拦截） |
+| `Rule/Reject.lsr` | `AdGuard` | PCDN / 追踪 / 手机隐私遥测 / 运营商劫持与假软件域名拦截（已剔除过时公有云 IP-CIDR 及与可莉去广告插件重复项，补充 HTTPDNS、`bufanche domains-A` 隐私遥测规则与异常 IP 拦截） |
 | `Rule/Google.lsr` | `Google` | Google 非 AI 服务补充（`amp.akamaized.net` 及 `8.8.8.8`/`8.8.4.4` DNS，不含广域 GCP IP；Google AI 已归入 `AI`） |
 | `Rule/AI.lsr` | `AI` | AI 补充代理规则（Google AI 子域补集 / Cursor / Windsurf / Codeium / JetBrains AI / Copilot 补集 / Dify / Cloudflare AI Gateway / 创作工具等，已剔除可莉 `AI.lsr` 已收录项；需置于 `Google.lsr` / `Microsoft.lsr` 之前） |
 | `Rule/Dev.lsr` | `GitHub` | 开发平台补集（GitLab Pages / Docker R2 & S3 / Homebrew / Rust，配合可莉 `GitHub.lsr`、`GitLab.lsr`、`Docker.lsr` 使用） |
