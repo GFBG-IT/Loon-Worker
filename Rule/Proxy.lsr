@@ -1,6 +1,6 @@
-# 自定义代理与 Apple 海外受限代理规则（已与可莉 Proxy.lsr 去重）
-# RuleCount: 80
-# Updated: 2026-12-15
+# 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，已与可莉 Proxy.lsr 去重，合并 OneDrive 独有项）
+# RuleCount: 74
+# Updated: 2026-12-20
 
 # 常用站点
 DOMAIN-SUFFIX,javtape.net
@@ -22,7 +22,6 @@ DOMAIN-SUFFIX,user.one
 DOMAIN-SUFFIX,supjav.blog
 DOMAIN-SUFFIX,supremejav.com
 DOMAIN-SUFFIX,girigirilove.icu
-DOMAIN-SUFFIX,native.guazi
 DOMAIN-SUFFIX,cilixiong.cc
 DOMAIN-SUFFIX,heitaodj.com
 # immortalwrt
@@ -43,7 +42,6 @@ DOMAIN-SUFFIX,bufanche.com
 DOMAIN-SUFFIX,kelee.one
 DOMAIN,www.nsloon.com
 DOMAIN,c0.jdbstatic.com
-DOMAIN-KEYWORD,missav
 # 本地规则迁移与拓展
 DOMAIN-SUFFIX,youplay-app.com
 DOMAIN-SUFFIX,honeygain.com
@@ -52,10 +50,11 @@ DOMAIN-SUFFIX,rc-backup.com
 DOMAIN-SUFFIX,tailwindcss.com
 DOMAIN-SUFFIX,tailwindui.com
 # 边界代理纠偏
-DOMAIN,cdn.jsdelivr.net
 DOMAIN,cdn.cloudflare.steamstatic.com
-DOMAIN-SUFFIX,notion.so
 # 网盘补充
+DOMAIN,paper-attachments.s3.amazonaws.com
+DOMAIN-SUFFIX,sharepoint.com
+DOMAIN-SUFFIX,sharepointonline.com
 DOMAIN-SUFFIX,dash.ai
 DOMAIN-SUFFIX,docsend.com
 DOMAIN-SUFFIX,hellofax.com
@@ -81,13 +80,8 @@ DOMAIN,news-events.apple.com
 DOMAIN,books.itunes.apple.com
 DOMAIN,api-glb-sea.smoot.apple.com
 DOMAIN,apple.comscoreresearch.com
-DOMAIN,blobstore.apple.com
 DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN-SUFFIX,appsto.re
 # iCloud Private Relay（补齐可莉 iCloudPrivateRelay.lsr 全量域名）
 DOMAIN,mask.icloud.com
 DOMAIN,mask-api.icloud.com
 DOMAIN,mask-h2.icloud.com
-DOMAIN,mask.apple-dns.net
-DOMAIN,mask-api.fe.apple-dns.net
-DOMAIN,mask-t.apple-dns.net

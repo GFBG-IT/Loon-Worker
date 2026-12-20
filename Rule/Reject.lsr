@@ -1,6 +1,6 @@
-# PCDN / 追踪 / 运营商劫持拦截规则（已与可莉去广告插件去重）
-# RuleCount: 745
-# Updated: 2026-12-17
+# PCDN / 追踪 / 运营商劫持拦截规则（已去重内部覆盖项及插件精确后缀重复项，剔除整站误杀域名）
+# RuleCount: 706
+# Updated: 2026-12-20
 
 # 1. 网心科技 / 迅雷系
 DOMAIN-SUFFIX,onethingpcs.com
@@ -17,8 +17,6 @@ DOMAIN-SUFFIX,00cdn.com
 DOMAIN-SUFFIX,88cdn.com
 DOMAIN-SUFFIX,p2cdn.com
 DOMAIN-SUFFIX,thundercdn.com
-DOMAIN-SUFFIX,xunlei.com
-DOMAIN-SUFFIX,images-cluster.xycloud.com
 DOMAIN-SUFFIX,xycdn.cn
 DOMAIN-SUFFIX,xycloud.com
 DOMAIN-SUFFIX,onethingcloud.com
@@ -26,37 +24,18 @@ DOMAIN-SUFFIX,onethingcloud.cn
 DOMAIN-SUFFIX,sxyun.com
 # 2. 腾讯系
 DOMAIN-SUFFIX,p.tencentmusic.com
-DOMAIN-SUFFIX,vlivep2p.tc.qq.com
-DOMAIN-SUFFIX,p2p.qq.com
-DOMAIN-SUFFIX,p2p.vod.v.qq.com
-DOMAIN-SUFFIX,p2ptun.qq.com
-DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com
-DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com
 DOMAIN-SUFFIX,stun.qqlive.qq.com
 DOMAIN-SUFFIX,stun-a1.qq.com
 DOMAIN-SUFFIX,signal.qvb.qcloud.com
 DOMAIN-SUFFIX,stun.qvb.qcloud.com
 DOMAIN-WILDCARD,*p2p*.qq.com
-DOMAIN-WILDCARD,*pcdn*.l.qq.com
 DOMAIN-SUFFIX,p2p.huya.com
 DOMAIN-SUFFIX,stun.douyucdn.cn
 DOMAIN-SUFFIX,stun1.douyucdn.cn
 DOMAIN-SUFFIX,stun.hitv.com
-DOMAIN-SUFFIX,dyp2p-ali.douyucdn.cn
-DOMAIN-SUFFIX,dyp2p-hw.douyucdn.cn
-DOMAIN-SUFFIX,p2p-ali.douyucdn.cn
-DOMAIN-SUFFIX,p2pchunk-hw.douyucdn.cn
-DOMAIN-SUFFIX,p2pchunk-table.douyucdn.cn
-DOMAIN-SUFFIX,p2pchunk-ws.douyucdn.cn
-DOMAIN-SUFFIX,p2perrorlog.douyucdn.cn
-DOMAIN-SUFFIX,p2plive-ali.douyucdn.cn
-DOMAIN-SUFFIX,p2plive-ws.douyucdn.cn
-DOMAIN-SUFFIX,p2plog.douyucdn.cn
-DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn
 DOMAIN-SUFFIX,bjfesdk.douyucdn.cn
 DOMAIN-SUFFIX,dotcounter.douyucdn.cn
 DOMAIN-SUFFIX,sdkapi.douyucdn.cn
-DOMAIN-SUFFIX,p2p.douyucdn.cn
 DOMAIN-WILDCARD,*p2p*douyucdn.cn
 DOMAIN-WILDCARD,*p2p*douyucdn2.cn
 DOMAIN-SUFFIX,beacon.qq.com
@@ -68,10 +47,6 @@ DOMAIN-SUFFIX,trackercdn.kugou.com
 DOMAIN-SUFFIX,mobiletrackercdn.kugou.com
 DOMAIN-SUFFIX,d.kugou.com
 # 3. 阿里系
-DOMAIN-SUFFIX,p2p.youku.com
-DOMAIN-SUFFIX,pcdn-ali.youku.com
-DOMAIN-SUFFIX,pcdn.youku.com
-DOMAIN-SUFFIX,cibn-pcdn.youku.com
 DOMAIN-SUFFIX,pcdn.livelive.cn
 DOMAIN-WILDCARD,*p2p*.youku.com
 DOMAIN-WILDCARD,*pcdn*.youku.com
@@ -103,13 +78,6 @@ DOMAIN-SUFFIX,pos.baidu.com
 # 6. 爱奇艺
 DOMAIN-SUFFIX,data-qvs.iqiyi.com
 DOMAIN-SUFFIX,tpa-hcdn.iqiyi.com
-DOMAIN-SUFFIX,m-pcdn-info.iqiyi.com
-DOMAIN-SUFFIX,m-pcdn-info.is.iqiyi.com
-DOMAIN-SUFFIX,pcdn-ali.iqiyi.com
-DOMAIN-SUFFIX,pcdn-bj.iqiyi.com
-DOMAIN-SUFFIX,pcdn-clients.iqiyi.com
-DOMAIN-SUFFIX,pcdn-dispatch.iqiyi.com
-DOMAIN-SUFFIX,pcdn.iqiyi.com
 DOMAIN-WILDCARD,*pcdn*.iqiyi.com
 DOMAIN-SUFFIX,hcdn.qiyi.com
 DOMAIN-SUFFIX,cachecdn.v.iqiyi.com
@@ -117,17 +85,13 @@ DOMAIN-SUFFIX,meta-cdn.video.iq.com
 DOMAIN-SUFFIX,data6.video.iqiyi.com
 DOMAIN-SUFFIX,pdata.video.qiyi.com
 # 7. 哔哩哔哩
-DOMAIN-SUFFIX,mcdn.bilivideo.cn
 DOMAIN-SUFFIX,mcdn.bilivideo.com
 DOMAIN-SUFFIX,p2p.bilibili.com
 DOMAIN-SUFFIX,pcdn.bilibili.com
-DOMAIN-SUFFIX,upos-bstar-pcdn.bilivideo.com
-DOMAIN-SUFFIX,upos-sz-pcdn.bilivideo.com
 DOMAIN-WILDCARD,*pcdn*.bilivideo.com
 DOMAIN-WILDCARD,*pcdn*.biliapi.net
 DOMAIN-WILDCARD,*mcdn*.biliapi.net
 DOMAIN-WILDCARD,*p2p*.chat.bilibili.com
-DOMAIN-SUFFIX,pcdn.biliapi.net
 DOMAIN-SUFFIX,pcdn.biliapi.com
 DOMAIN-SUFFIX,mcdn.bilivideo.net
 DOMAIN-SUFFIX,p2p.bilivideo.com
@@ -387,7 +351,6 @@ DOMAIN-SUFFIX,sifuji.cn
 DOMAIN-SUFFIX,sifuka.cn
 DOMAIN-SUFFIX,tjqonline.cn
 DOMAIN-SUFFIX,tt3sm4.cn
-DOMAIN-SUFFIX,tuia.cn
 DOMAIN-SUFFIX,urlaw.cn
 DOMAIN-SUFFIX,urlet.cn
 DOMAIN-SUFFIX,vegaschina.cn
@@ -592,7 +555,6 @@ DOMAIN-SUFFIX,ad.intl.xiaomi.com
 DOMAIN-SUFFIX,ad.mi.com
 DOMAIN-SUFFIX,ad.miui.com
 DOMAIN-SUFFIX,ad.rus.xiaomi.com
-DOMAIN-SUFFIX,ad.xiaomi.com
 DOMAIN-SUFFIX,ads.mi.com
 DOMAIN-SUFFIX,adv.l7.34.sec.miui.com
 DOMAIN-SUFFIX,adv.sec.intl.miui.com
@@ -772,7 +734,6 @@ DOMAIN-SUFFIX,h.trace.qq.com
 DOMAIN-SUFFIX,log.zijieapi.com
 DOMAIN-SUFFIX,mon.zijieapi.com
 DOMAIN-SUFFIX,sdkreport.e.qq.com
-DOMAIN-SUFFIX,xs.gdt.qq.com
 # 其他设备 / 应用遥测
 DOMAIN-SUFFIX,logserver.nzxcloud.cn
 DOMAIN-SUFFIX,sea-log-rcv.vansound.com

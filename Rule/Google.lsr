@@ -1,7 +1,20 @@
-# Google 非 AI 服务补充规则（Google AI 已归入 AI 策略组；不含广域 GCP IP）
-# RuleCount: 3
-# Updated: 2026-12-13
+# Google 补充规则（含显式 *.google / Antigravity / g.ai，不依赖 DOMAIN-KEYWORD,google；需置于 AI.lsr 之前）
+# RuleCount: 14
+# Updated: 2026-12-20
 
+# > 显式 *.google AI 子域（避免依赖上游 DOMAIN-KEYWORD,google）
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,jules.google
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,antigravity.google
+# > 可莉 Google.lsr 未收录项
+DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,antigravity-unleash.goog
+AND,((DOMAIN-KEYWORD,antigravity-auto-updater-),(DOMAIN-SUFFIX,run.app))
+DOMAIN-SUFFIX,cloud.cupronickel.goog
 # > Google AMP / Public DNS
 DOMAIN,amp.akamaized.net
 IP-CIDR,8.8.8.8/32,no-resolve

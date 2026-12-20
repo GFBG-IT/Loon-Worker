@@ -1,6 +1,6 @@
-# 自定义直连、高优防误代理直连与 BT/PT 规则（已与可莉直连集安全去重）
-# RuleCount: 169
-# Updated: 2026-12-15
+# 自定义直连、高优防误代理直连与 BT/PT 规则（已去重并剔除泛化全球 CDN/SaaS 及冲突规则）
+# RuleCount: 155
+# Updated: 2026-12-20
 
 # 1. 操作系统 & 网络连接检测
 DOMAIN-SUFFIX,dns.msftncsi.com
@@ -13,14 +13,8 @@ DOMAIN-SUFFIX,fclouddns.com
 DOMAIN-SUFFIX,srscdn.com
 DOMAIN-SUFFIX,ks-cdn.net
 DOMAIN-SUFFIX,ksyuncmdn.com
-DOMAIN-SUFFIX,akamai.net
-DOMAIN-SUFFIX,akamaiedge.net
-DOMAIN-SUFFIX,adobe.com
-DOMAIN-SUFFIX,jsdelivr.net
-DOMAIN-SUFFIX,esm.sh
 DOMAIN-SUFFIX,alivod.com
 DOMAIN-SUFFIX,cdn-go.net
-DOMAIN-SUFFIX,hwcdn.net
 DOMAIN-SUFFIX,cncssr.com
 # 5. 国内关键互联网服务 & 企业官网
 DOMAIN-SUFFIX,tclai.top
@@ -44,7 +38,6 @@ DOMAIN-SUFFIX,sectigo.com
 DOMAIN-SUFFIX,iana.org
 DOMAIN-SUFFIX,verisign.com
 # 8. 游戏 & 娱乐平台
-DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,blizzard.com
@@ -61,7 +54,6 @@ DOMAIN-SUFFIX,tp-link.com
 # 11.常用APP
 DOMAIN-SUFFIX,qianji.app
 DOMAIN,api.day.app
-DOMAIN-SUFFIX,bitwarden.com
 # 12.自定义地址
 DOMAIN-SUFFIX,20220412.xyz
 DOMAIN-SUFFIX,yunsert.com
@@ -98,11 +90,9 @@ DOMAIN-SUFFIX,bololoapp3.com
 DOMAIN-SUFFIX,dh-global-team.net
 DOMAIN-SUFFIX,ipv4only.arpa
 # 其他直连
-DOMAIN-SUFFIX,cloudflareclient.com
 DOMAIN,api.revenuecat.com
 DOMAIN-SUFFIX,siteintercept.qualtrics.com
 DOMAIN-SUFFIX,us-east-1.prod.service.minerva.devices.a2z.com
-DOMAIN,blank_1688.com
 DOMAIN-SUFFIX,ihg.com
 DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,appdynamics.com
@@ -110,9 +100,7 @@ DOMAIN-SUFFIX,apptentive.com
 DOMAIN-SUFFIX,marriott.com
 DOMAIN-SUFFIX,inauth.com
 DOMAIN-SUFFIX,bazaarvoice.com
-DOMAIN-SUFFIX,mapbox.com
 DOMAIN,api.pass2u.net
-DOMAIN,apple-relay.fastly-edge.com
 # BT / PT 站点直连
 DOMAIN-SUFFIX,jptv.club
 DOMAIN-SUFFIX,audiences.me
@@ -138,7 +126,6 @@ DOMAIN-SUFFIX,rousi.zip
 DOMAIN-SUFFIX,pterclub.net
 DOMAIN-SUFFIX,sharkpt.net
 DOMAIN-SUFFIX,zhuque.in
-DOMAIN-SUFFIX,avistaz.to
 DOMAIN-SUFFIX,blutopia.cc
 DOMAIN-SUFFIX,digitalcore.club
 DOMAIN-SUFFIX,iptorrents.com
@@ -169,7 +156,6 @@ DOMAIN-SUFFIX,ilovelemonhd.me
 DOMAIN-SUFFIX,lemonhd.club
 DOMAIN-SUFFIX,lemonhd.net
 DOMAIN-SUFFIX,lemonhd.org
-DOMAIN-SUFFIX,hdsky.me
 DOMAIN-SUFFIX,pt.upxin.net
 DOMAIN-SUFFIX,pt.0ff.cc
 DOMAIN-SUFFIX,share.ilolicon.com
