@@ -1,6 +1,6 @@
 # Google 补充规则（含显式 *.google / Antigravity / g.ai，不依赖 DOMAIN-KEYWORD,google；需置于 AI.lsr 之前）
 # RuleCount: 14
-# Updated: 2026-12-20
+# Updated: 2026-12-21
 
 # > 显式 *.google AI 子域（避免依赖上游 DOMAIN-KEYWORD,google）
 DOMAIN-SUFFIX,deepmind.google
@@ -13,7 +13,7 @@ DOMAIN-SUFFIX,antigravity.google
 # > 可莉 Google.lsr 未收录项
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,antigravity-unleash.goog
-AND,((DOMAIN-KEYWORD,antigravity-auto-updater-),(DOMAIN-SUFFIX,run.app))
+AND,((DOMAIN-SUFFIX,run.app),(DOMAIN-KEYWORD,antigravity-auto-updater-))
 DOMAIN-SUFFIX,cloud.cupronickel.goog
 # > Google AMP / Public DNS
 DOMAIN,amp.akamaized.net

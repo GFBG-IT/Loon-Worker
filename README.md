@@ -17,8 +17,8 @@
 | `Rule/Google.lsr` | `Google` | Google 补充规则（显式 `*.google` AI 子域、`g.ai`、`antigravity-unleash.goog`、`cloud.cupronickel.goog`、`amp.akamaized.net` 及 `8.8.8.8`/`8.8.4.4` DNS，已剔除被上游精确后缀覆盖项；需置于 `AI.lsr` 之前） |
 | `Rule/AI.lsr` | `AI` | AI 补充代理规则（Meta Muse AI / Cursor / Windsurf / Codeium / Copilot 补集 / Dify / Cloudflare AI Gateway / 创作工具等，零 `DOMAIN-KEYWORD`，已与可莉 `AI.lsr` 去重） |
 | `Rule/Dev.lsr` | `GitHub` | 开发平台补集（GitLab Pages / Docker R2 & S3 / Homebrew / Rust，零 `DOMAIN-KEYWORD`，已移除退役域名 `homebrew.bintray.com`） |
-| `Rule/Proxy.lsr` | `Proxy` | 自定义代理、OneDrive 独有域名补集（`sharepoint.com`/`sharepointonline.com`）、Apple 海外受限服务与全量 iCloud Private Relay、Tailscale 控制面/登录域名、网盘补集（零 `DOMAIN-KEYWORD`，已与可莉 `Proxy.lsr` 去重并移除无效 TLD `native.guazi`） |
-| `Rule/Direct.lsr` | `DIRECT` | 高优防误代理直连、自定义直连、AWS 中国区 DNS 通配符、BT/PT 站点、UDP 直连端口与 FakeIP 防回环（已去重并剔除泛化全球 CDN/SaaS、`blank_1688.com` 与 Private Relay 冲突项） |
+| `Rule/Proxy.lsr` | `Proxy` | 自定义代理、Stripe 支付、OneDrive 个人版全量精确域名（替代含 `DOMAIN-KEYWORD` 的上游 `OneDrive.lsr`/`Stripe.lsr`）、Apple 海外受限服务与全量 iCloud Private Relay（6 条）、Tailscale 控制面/登录域名、网盘补集（零 `DOMAIN-KEYWORD`） |
+| `Rule/Direct.lsr` | `DIRECT` | 高优防误代理直连、自定义直连、AWS 中国区 DNS 通配符、BT/PT 站点、UDP 直连端口与 FakeIP 防回环（`28.0.0.0/8` 规范归零，已移除与可莉 `Proxy.lsr` 冲突的 `dmhy.org`） |
 | `Rule/GeoIP_CN.lsr` | `DIRECT` | 中国大陆 GeoIP 兜底规则（`GEOIP,CN`，挂载于 `[Remote Rule]` 末尾） |
 
 ## 推荐搭配的可莉 ShuntRules

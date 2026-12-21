@@ -1,6 +1,6 @@
-# 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，已与可莉 Proxy.lsr 去重，合并 OneDrive 独有项）
-# RuleCount: 74
-# Updated: 2026-12-20
+# 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
+# RuleCount: 93
+# Updated: 2026-12-21
 
 # 常用站点
 DOMAIN-SUFFIX,javtape.net
@@ -51,8 +51,25 @@ DOMAIN-SUFFIX,tailwindcss.com
 DOMAIN-SUFFIX,tailwindui.com
 # 边界代理纠偏
 DOMAIN,cdn.cloudflare.steamstatic.com
-# 网盘补充
+# Stripe 支付（零 DOMAIN-KEYWORD，覆盖 ChinaMaxNoIP 直连误判）
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripecdn.com
+DOMAIN-SUFFIX,stripe.global
+# 网盘补充（含 OneDrive 个人版全量精确域名，替代含关键词的 OneDrive.lsr）
 DOMAIN,paper-attachments.s3.amazonaws.com
+DOMAIN-SUFFIX,1drv.com
+DOMAIN-SUFFIX,1drv.ms
+DOMAIN-SUFFIX,onedrive.com
+DOMAIN-SUFFIX,onedrive.live.com
+DOMAIN-SUFFIX,photos.live.com
+DOMAIN-SUFFIX,storage.live.com
+DOMAIN-SUFFIX,livefilestore.com
+DOMAIN-SUFFIX,microsoftpersonalcontent.com
+DOMAIN-SUFFIX,storage.msn.com
+DOMAIN-SUFFIX,skydrive.wns.windows.com
+DOMAIN-SUFFIX,oneclient.sfx.ms
+DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,sharepoint.com
 DOMAIN-SUFFIX,sharepointonline.com
 DOMAIN-SUFFIX,dash.ai
@@ -81,7 +98,10 @@ DOMAIN,books.itunes.apple.com
 DOMAIN,api-glb-sea.smoot.apple.com
 DOMAIN,apple.comscoreresearch.com
 DOMAIN,gspe1-ssl.ls.apple.com
-# iCloud Private Relay（补齐可莉 iCloudPrivateRelay.lsr 全量域名）
-DOMAIN,mask.icloud.com
+# iCloud Private Relay（对齐可莉 iCloudPrivateRelay.lsr 全量 6 条）
+DOMAIN-SUFFIX,mask.icloud.com
 DOMAIN,mask-api.icloud.com
-DOMAIN,mask-h2.icloud.com
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN,mask-api.fe.apple-dns.net
+DOMAIN,mask.apple-dns.net
+DOMAIN,mask-t.apple-dns.net
