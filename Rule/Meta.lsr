@@ -1,0 +1,32 @@
+# Meta 全业务补充代理规则（配合可莉 Facebook.lsr / Threads.lsr 使用，零 DOMAIN-KEYWORD）
+# RuleCount: 25
+# Updated: 2026-12-25
+
+# > Meta Muse & AI（优先于 AI 规则集）
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,llama.com
+# > Threads 新主域 / 短链 / 支付与业务补集
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fb.watch
+DOMAIN-SUFFIX,ig.com
+DOMAIN-SUFFIX,fbpay.com
+DOMAIN-SUFFIX,fbpigeon.com
+DOMAIN-SUFFIX,fb.design
+DOMAIN-SUFFIX,wit.ai
+DOMAIN-SUFFIX,onavo.com
+DOMAIN-SUFFIX,meta.org
+DOMAIN-SUFFIX,metaquest.com
+DOMAIN-SUFFIX,mapillary.com
+# > Meta 开源与开发者生态
+DOMAIN-SUFFIX,pytorch.org
+DOMAIN-SUFFIX,react.dev
+DOMAIN-SUFFIX,reactnative.dev
+DOMAIN-SUFFIX,graphql.org
+DOMAIN-SUFFIX,docusaurus.io
+DOMAIN-SUFFIX,jestjs.io
+DOMAIN-SUFFIX,buck2.build
+DOMAIN-SUFFIX,watchman.dev
