@@ -1,6 +1,6 @@
 # 自定义直连、高优防误代理直连与 BT/PT 规则（已去重并剔除泛化全球 CDN/SaaS 及冲突规则）
-# RuleCount: 154
-# Updated: 2026-12-21
+# RuleCount: 183
+# Updated: 2026-12-26
 
 # 1. 操作系统 & 网络连接检测
 DOMAIN-SUFFIX,dns.msftncsi.com
@@ -101,6 +101,47 @@ DOMAIN-SUFFIX,marriott.com
 DOMAIN-SUFFIX,inauth.com
 DOMAIN-SUFFIX,bazaarvoice.com
 DOMAIN,api.pass2u.net
+# > 抖音 / 字节跳动
+DOMAIN,app-alpha.bytedance.net
+DOMAIN-SUFFIX,bytegecko.com
+DOMAIN-SUFFIX,volces.com
+DOMAIN,polaris5-normal-gl2.zijieapi.com
+DOMAIN,ads5-normal-lf.zijieapi.com
+# > 哔哩哔哩
+DOMAIN,hilo.bilibili.com
+DOMAIN,upos-sz-mirrorhw.bilivideo.com
+# > 拼多多
+DOMAIN,api.pinduoduo.com
+# > 小红书
+DOMAIN-SUFFIX,xhscdn.com
+# > 阿里巴巴
+DOMAIN,mtl.alibaba-inc.com
+DOMAIN-SUFFIX,uc.cmd
+DOMAIN,unpm-upaas.quark.cn
+DOMAIN-SUFFIX,qianwen.com
+DOMAIN-SUFFIX,amap.com
+# > 腾讯
+DOMAIN-SUFFIX,mta.qq.com
+# > 中国联通
+DOMAIN-SUFFIX,client.10010.com
+DOMAIN,smartad.10010.com
+DOMAIN,loginxx.10010.com
+DOMAIN,card.10010.com
+DOMAIN,pushservice.10010.com
+DOMAIN-SUFFIX,chinaunicom.cn
+# > Mapbox
+DOMAIN,api.mapbox.com
+DOMAIN,config.mapbox.com
+DOMAIN,events.mapbox.com
+# > 中兴
+DOMAIN-SUFFIX,ztems.com
+# > 石头科技
+DOMAIN,roborocklimited.zendesk.com
+# > Akamai
+DOMAIN-SUFFIX,cn.akamaitech.net
+# > AppCloudCDN
+DOMAIN,chassis-cdn.appcloudcdn.com
+DOMAIN,idaily-cdn.appcloudcdn.com
 # BT / PT 站点直连
 DOMAIN-SUFFIX,jptv.club
 DOMAIN-SUFFIX,audiences.me

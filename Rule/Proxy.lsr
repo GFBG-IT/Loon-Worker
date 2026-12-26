@@ -1,6 +1,6 @@
 # 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
-# RuleCount: 93
-# Updated: 2026-12-21
+# RuleCount: 109
+# Updated: 2026-12-26
 
 # 常用站点
 DOMAIN-SUFFIX,javtape.net
@@ -105,3 +105,32 @@ DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN,mask-api.fe.apple-dns.net
 DOMAIN,mask.apple-dns.net
 DOMAIN,mask-t.apple-dns.net
+# > Fileball
+DOMAIN-SUFFIX,fileball.app
+# > IBAN
+DOMAIN-SUFFIX,iban.com
+# > HTTPTracker
+DOMAIN-SUFFIX,httptracker.com
+# > 哔哩哔哩
+DOMAIN,bsb.prts.cc
+DOMAIN,bsbsb.top
+# > 映匣
+DOMAIN,yingxia.getmegaportal.com
+# > LinuxDo
+DOMAIN,ping.ldstatic.com
+DOMAIN,cdn3.ldstatic.com
+DOMAIN,cdn.ldstatic.com
+# > Picsew
+DOMAIN-SUFFIX,picsew.app
+# > Branch
+DOMAIN-SUFFIX,branch.io
+# > ScorecardResearch
+DOMAIN-SUFFIX,scorecardresearch.com
+# > Snapchat
+DOMAIN-SUFFIX,snapkit.com
+# > Home Assistant
+DOMAIN-SUFFIX,home-assistant.io
+# > Sentry
+DOMAIN,o30969.ingest.us.sentry.io
+# > Loon
+DOMAIN-SUFFIX,nsloon.app

@@ -1,0 +1,6 @@
+# Apple 补充规则（可莉 Apple.lsr 未收录的 Apple 服务域名补集，零 DOMAIN-KEYWORD；置于 Apple.lsr 之后、国内直连兜底之前）
+# RuleCount: 1
+# Updated: 2026-12-26
+
+# > Apple
+DOMAIN-SUFFIX,ampaeservices.com

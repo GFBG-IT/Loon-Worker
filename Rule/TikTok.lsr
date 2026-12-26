@@ -1,0 +1,6 @@
+# TikTok 补充规则（可莉 TikTok.lsr 未收录的海外特效 CDN 补集，零 DOMAIN-KEYWORD；置于 TikTok.lsr 之后）
+# RuleCount: 1
+# Updated: 2026-12-26
+
+# > TikTok
+DOMAIN-SUFFIX,byteeffecttos-g.com
