@@ -1,6 +1,6 @@
 # 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
-# RuleCount: 117
-# Updated: 2026-12-27
+# RuleCount: 119
+# Updated: 2026-12-28
 
 # 常用站点
 DOMAIN-SUFFIX,javtape.net
@@ -98,13 +98,15 @@ DOMAIN,books.itunes.apple.com
 DOMAIN,api-glb-sea.smoot.apple.com
 DOMAIN,apple.comscoreresearch.com
 DOMAIN,gspe1-ssl.ls.apple.com
-# iCloud Private Relay（对齐可莉 iCloudPrivateRelay.lsr 全量 6 条）
+# iCloud Private Relay（对齐可莉 iCloudPrivateRelay.lsr 全量 6 条 + Fastly 中继 2 条）
 DOMAIN-SUFFIX,mask.icloud.com
 DOMAIN,mask-api.icloud.com
 DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN,mask-api.fe.apple-dns.net
 DOMAIN,mask.apple-dns.net
 DOMAIN,mask-t.apple-dns.net
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,ohttp-relay1.fastly-edge.com
 # > Fileball
 DOMAIN-SUFFIX,fileball.app
 # > IBAN

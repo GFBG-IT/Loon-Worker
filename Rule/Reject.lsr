@@ -1,6 +1,6 @@
 # PCDN / 追踪 / 运营商劫持拦截规则（已去重内部覆盖项及插件精确后缀重复项，剔除整站误杀域名）
-# RuleCount: 715
-# Updated: 2026-12-27
+# RuleCount: 714
+# Updated: 2026-12-28
 
 # 1. 网心科技 / 迅雷系
 DOMAIN-SUFFIX,onethingpcs.com
@@ -743,8 +743,6 @@ DOMAIN-SUFFIX,trackerfeed.ddxq.mobi
 DOMAIN,browser-intake-us5-datadoghq.com
 # > Gamesight
 DOMAIN-SUFFIX,gsght.com
-# > Fastly
-DOMAIN,ohttp-relay1.fastly-edge.com
 # > 其他广告 / 追踪
 DOMAIN-SUFFIX,gloaphoo.net
 DOMAIN-SUFFIX,wugroansaghadry.com
