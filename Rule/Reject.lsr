@@ -1,5 +1,5 @@
 # PCDN / 追踪 / 运营商劫持拦截规则（已去重内部覆盖项及插件精确后缀重复项，剔除整站误杀域名）
-# RuleCount: 711
+# RuleCount: 713
 # Updated: 2026-12-27
 
 # 1. 网心科技 / 迅雷系
@@ -748,3 +748,6 @@ DOMAIN,ohttp-relay1.fastly-edge.com
 # > 其他广告 / 追踪
 DOMAIN-SUFFIX,gloaphoo.net
 DOMAIN-SUFFIX,wugroansaghadry.com
+# > 疑似广告
+DOMAIN-SUFFIX,kwapotren.com
+DOMAIN-SUFFIX,vlapinor.com

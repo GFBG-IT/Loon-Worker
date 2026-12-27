@@ -1,5 +1,5 @@
 # 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
-# RuleCount: 115
+# RuleCount: 116
 # Updated: 2026-12-27
 
 # 常用站点
@@ -145,3 +145,5 @@ DOMAIN-SUFFIX,meiguodizhi.com
 # > 福利吧
 DOMAIN-SUFFIX,fuliba2023.net
 DOMAIN-SUFFIX,wnflb2023.com
+# > Temp-Mail
+DOMAIN-SUFFIX,temp-mail.org
