@@ -1,5 +1,5 @@
 # PCDN / 追踪 / 运营商劫持拦截规则（已去重内部覆盖项及插件精确后缀重复项，剔除整站误杀域名）
-# RuleCount: 713
+# RuleCount: 715
 # Updated: 2026-12-27
 
 # 1. 网心科技 / 迅雷系
@@ -751,3 +751,7 @@ DOMAIN-SUFFIX,wugroansaghadry.com
 # > 疑似广告
 DOMAIN-SUFFIX,kwapotren.com
 DOMAIN-SUFFIX,vlapinor.com
+# > 抖音广告
+DOMAIN,ads5-normal-lf.zijieapi.com
+# > 中国联通广告
+DOMAIN,smartad.10010.com
