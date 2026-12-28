@@ -209,7 +209,7 @@ IP-CIDR,28.0.0.0/8,no-resolve
 # > 其他
 DOMAIN-SUFFIX,jike.info
 DOMAIN,atap.aimap.com
-IP-CIDR,43.159.235.61/32,no-resolve
+IP-CIDR,43.159.235.0/24,no-resolve
 # > 阿里巴巴
 DOMAIN,mum.alibabachengdun.net
 # > 哔哩哔哩
@@ -218,4 +218,4 @@ DOMAIN-SUFFIX,liuliu.life
 # > 华数TV
 DOMAIN-SUFFIX,wasu.tv
 # > 拼多多
-IP-CIDR6,240d:c000:f031:f100:9224:fb26:60c:0/128,no-resolve
+IP-CIDR6,240d:c000:f031:f100::/64,no-resolve
