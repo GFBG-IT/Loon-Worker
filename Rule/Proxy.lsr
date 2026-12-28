@@ -1,5 +1,5 @@
 # 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
-# RuleCount: 119
+# RuleCount: 135
 # Updated: 2026-12-28
 
 # 常用站点
@@ -151,3 +151,20 @@ DOMAIN-SUFFIX,wnflb2023.com
 DOMAIN-SUFFIX,temp-mail.org
 # > Bark
 DOMAIN,bark.saevio.top
+# > IP 查询 & 网络诊断
+DOMAIN-SUFFIX,ifconfig.com
+DOMAIN-SUFFIX,ip-api.com
+DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,shuyz.com
+DOMAIN-SUFFIX,ifconfig.me
+DOMAIN-SUFFIX,ipify.org
+DOMAIN-SUFFIX,ipapi.co
+DOMAIN,checkip.amazonaws.com
+DOMAIN-SUFFIX,ipsb.net
+DOMAIN-SUFFIX,test-ipv6.com
+DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,ipwho.is
+DOMAIN-SUFFIX,iplocate.io
+DOMAIN-SUFFIX,ipquery.io
+DOMAIN-SUFFIX,proxycheck.io
