@@ -1,5 +1,5 @@
 # 自定义直连、高优防误代理直连与 BT/PT 规则（已去重并剔除泛化全球 CDN/SaaS 及冲突规则）
-# RuleCount: 176
+# RuleCount: 184
 # Updated: 2026-12-28
 
 # 1. 操作系统 & 网络连接检测
@@ -206,3 +206,16 @@ DOMAIN-WILDCARD,*.awsdns-cn-??.top
 DOMAIN-WILDCARD,*.awsdns-cn-??.cn
 # FakeIP 防回环
 IP-CIDR,28.0.0.0/8,no-resolve
+# > 其他
+DOMAIN-SUFFIX,jike.info
+DOMAIN,atap.aimap.com
+IP-CIDR,43.159.235.61/32,no-resolve
+# > 阿里巴巴
+DOMAIN,mum.alibabachengdun.net
+# > 哔哩哔哩
+DOMAIN,upos-sz-mirrorhwo1.bilivideo.com
+DOMAIN-SUFFIX,liuliu.life
+# > 华数TV
+DOMAIN-SUFFIX,wasu.tv
+# > 拼多多
+IP-CIDR6,240d:c000:f031:f100:9224:fb26:60c:0/128,no-resolve

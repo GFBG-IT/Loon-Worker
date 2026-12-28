@@ -1,5 +1,5 @@
 # 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
-# RuleCount: 135
+# RuleCount: 150
 # Updated: 2026-12-28
 
 # 常用站点
@@ -168,3 +168,23 @@ DOMAIN-SUFFIX,ipwho.is
 DOMAIN-SUFFIX,iplocate.io
 DOMAIN-SUFFIX,ipquery.io
 DOMAIN-SUFFIX,proxycheck.io
+# > 其他
+DOMAIN-SUFFIX,monk.party
+DOMAIN,son.zhiaon.top
+DOMAIN-SUFFIX,fabrika.build
+DOMAIN,scriptore.imarkr.com
+DOMAIN,gravatar.loli.net
+DOMAIN,gravatar.cat.net
+DOMAIN-SUFFIX,lumaozhanghao.com
+DOMAIN-SUFFIX,acc199.com
+DOMAIN-SUFFIX,getpipe.today
+DOMAIN-SUFFIX,javrocket.top
+DOMAIN-SUFFIX,zhangjm88.com
+# > Cloudflare
+DOMAIN-SUFFIX,imagedelivery.net
+# > Conflux
+DOMAIN-SUFFIX,conflux.one
+# > Chatra
+DOMAIN-SUFFIX,chatra.io
+# > MooProxy
+DOMAIN-SUFFIX,mooproxy.net
