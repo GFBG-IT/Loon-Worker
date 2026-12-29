@@ -1,5 +1,5 @@
 # 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
-# RuleCount: 156
+# RuleCount: 158
 # Updated: 2026-12-29
 
 # 常用站点
@@ -198,3 +198,6 @@ DOMAIN-SUFFIX,lrclib.net
 DOMAIN,store.steampowered.com
 # > goQR.me
 DOMAIN,api.qrserver.com
+# > Spotify 播客托管
+DOMAIN-SUFFIX,megaphone.fm
+DOMAIN-SUFFIX,simplecast.com
