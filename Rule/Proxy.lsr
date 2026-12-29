@@ -1,6 +1,6 @@
 # 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
-# RuleCount: 150
-# Updated: 2026-12-28
+# RuleCount: 154
+# Updated: 2026-12-29
 
 # 常用站点
 DOMAIN-SUFFIX,javtape.net
@@ -188,3 +188,11 @@ DOMAIN-SUFFIX,conflux.one
 DOMAIN-SUFFIX,chatra.io
 # > MooProxy
 DOMAIN-SUFFIX,mooproxy.net
+# > UNPKG
+DOMAIN-SUFFIX,unpkg.com
+# > LRCLIB
+DOMAIN-SUFFIX,lrclib.net
+# > Steam
+DOMAIN,store.steampowered.com
+# > goQR.me
+DOMAIN,api.qrserver.com
