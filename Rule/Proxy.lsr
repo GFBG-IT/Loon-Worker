@@ -1,5 +1,5 @@
 # 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
-# RuleCount: 154
+# RuleCount: 156
 # Updated: 2026-12-29
 
 # 常用站点
@@ -182,6 +182,8 @@ DOMAIN-SUFFIX,javrocket.top
 DOMAIN-SUFFIX,zhangjm88.com
 # > Cloudflare
 DOMAIN-SUFFIX,imagedelivery.net
+IP-CIDR,1.1.1.1/32,no-resolve
+IP-CIDR,1.0.0.1/32,no-resolve
 # > Conflux
 DOMAIN-SUFFIX,conflux.one
 # > Chatra
