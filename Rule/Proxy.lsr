@@ -1,6 +1,6 @@
 # 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
-# RuleCount: 158
-# Updated: 2026-12-29
+# RuleCount: 166
+# Updated: 2026-12-31
 
 # 常用站点
 DOMAIN-SUFFIX,javtape.net
@@ -116,12 +116,11 @@ DOMAIN-SUFFIX,httptracker.com
 # > 哔哩哔哩
 DOMAIN,bsb.prts.cc
 DOMAIN,bsbsb.top
+DOMAIN,bsb.wufeng.site
 # > 映匣
 DOMAIN,yingxia.getmegaportal.com
 # > LinuxDo
-DOMAIN,ping.ldstatic.com
-DOMAIN,cdn3.ldstatic.com
-DOMAIN,cdn.ldstatic.com
+DOMAIN-SUFFIX,ldstatic.com
 # > Picsew
 DOMAIN-SUFFIX,picsew.app
 # > Branch
@@ -132,8 +131,6 @@ DOMAIN-SUFFIX,scorecardresearch.com
 DOMAIN-SUFFIX,snapkit.com
 # > Home Assistant
 DOMAIN-SUFFIX,home-assistant.io
-# > Sentry
-DOMAIN,o30969.ingest.us.sentry.io
 # > Loon
 DOMAIN-SUFFIX,nsloon.app
 # > Contentful
@@ -180,6 +177,7 @@ DOMAIN-SUFFIX,acc199.com
 DOMAIN-SUFFIX,getpipe.today
 DOMAIN-SUFFIX,javrocket.top
 DOMAIN-SUFFIX,zhangjm88.com
+DOMAIN,mirror.yqu.moe
 # > Cloudflare
 DOMAIN-SUFFIX,imagedelivery.net
 IP-CIDR,1.1.1.1/32,no-resolve
@@ -201,3 +199,17 @@ DOMAIN,api.qrserver.com
 # > Spotify 播客托管
 DOMAIN-SUFFIX,megaphone.fm
 DOMAIN-SUFFIX,simplecast.com
+# > Render
+DOMAIN,upkit.onrender.com
+# > Fastly
+IP-CIDR,151.101.91.0/24,no-resolve
+# > Auth0
+DOMAIN,cdn.auth0.com
+# > Akamai
+IP-CIDR,23.44.215.0/24,no-resolve
+IP-CIDR,104.83.5.0/24,no-resolve
+# > Intercom
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN,egv4py1c-ios.mobile-messenger.intercom.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomassets.com

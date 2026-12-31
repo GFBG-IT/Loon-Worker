@@ -1,6 +1,6 @@
 # 自定义直连、高优防误代理直连与 BT/PT 规则（已去重并剔除泛化全球 CDN/SaaS 及冲突规则）
-# RuleCount: 187
-# Updated: 2026-12-29
+# RuleCount: 199
+# Updated: 2026-12-31
 
 # 1. 操作系统 & 网络连接检测
 DOMAIN-SUFFIX,dns.msftncsi.com
@@ -92,17 +92,18 @@ DOMAIN,api.pass2u.net
 DOMAIN,app-alpha.bytedance.net
 DOMAIN-SUFFIX,bytegecko.com
 DOMAIN-SUFFIX,volces.com
-DOMAIN,polaris5-normal-gl2.zijieapi.com
+DOMAIN-SUFFIX,zijieapi.com
 DOMAIN,p26-detailpage.byteimg.com
 DOMAIN-SUFFIX,ecombdapi.com
-DOMAIN,ma5-normal-lf.zijieapi.com
 # > 汽水音乐
 DOMAIN-SUFFIX,qishui.com
 # > 哔哩哔哩
 DOMAIN,hilo.bilibili.com
-DOMAIN,upos-sz-mirrorhw.bilivideo.com
+DOMAIN-SUFFIX,bilivideo.com
 # > 拼多多
-DOMAIN,api.pinduoduo.com
+DOMAIN-SUFFIX,pinduoduo.com
+DOMAIN-SUFFIX,pddpic.com
+DOMAIN-SUFFIX,pinduoduo.net
 # > 小红书
 DOMAIN-SUFFIX,xhscdn.com
 # > 阿里巴巴
@@ -112,19 +113,18 @@ DOMAIN,unpm-upaas.quark.cn
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,amap.com
 DOMAIN,bluedot.is.autonavi.com.gds.alibabadns.com
+DOMAIN-SUFFIX,tao.co
 # > 腾讯
 DOMAIN-SUFFIX,mta.qq.com
 DOMAIN-SUFFIX,woa.com
+DOMAIN-SUFFIX,map.qq.com
+DOMAIN,wx-channels4-webrtc-dk.tcdnlive.com
+DOMAIN,mlvbdc.live.tlivesource.com
 # > 中国联通
-DOMAIN-SUFFIX,client.10010.com
-DOMAIN,loginxx.10010.com
-DOMAIN,card.10010.com
-DOMAIN,pushservice.10010.com
+DOMAIN-SUFFIX,10010.com
 DOMAIN-SUFFIX,chinaunicom.cn
 # > Mapbox
-DOMAIN,api.mapbox.com
-DOMAIN,config.mapbox.com
-DOMAIN,events.mapbox.com
+DOMAIN-SUFFIX,mapbox.com
 # > 中兴
 DOMAIN-SUFFIX,ztems.com
 # > 石头科技
@@ -210,15 +210,35 @@ IP-CIDR,28.0.0.0/8,no-resolve
 DOMAIN-SUFFIX,jike.info
 DOMAIN,atap.aimap.com
 IP-CIDR,43.159.235.0/24,no-resolve
+DOMAIN-SUFFIX,mainlandip.com
+IP-CIDR,103.65.41.0/24,no-resolve
+DOMAIN-SUFFIX,whinbrook.com
 # > 阿里巴巴
 DOMAIN,mum.alibabachengdun.net
 DOMAIN,mum.alibabachengdun.com
 IP-CIDR,47.246.103.0/24,no-resolve
 # > 哔哩哔哩
-DOMAIN,upos-sz-mirrorhwo1.bilivideo.com
 DOMAIN-SUFFIX,liuliu.life
 # > 华数TV
 DOMAIN-SUFFIX,wasu.tv
 # > 拼多多
 IP-CIDR6,240d:c000:f031:f100::/64,no-resolve
 IP-CIDR6,240d:c000:f031:f200::/64,no-resolve
+# > 米家
+DOMAIN-SUFFIX,mijia.tech
+# > 小米
+DOMAIN,app.chat.xiaomi.net
+# > 数字人民币
+DOMAIN-SUFFIX,pbcdci.cn
+# > 12306
+DOMAIN-SUFFIX,12306.cn
+# > 京东
+DOMAIN-SUFFIX,jd.hk
+# > 抖音
+DOMAIN-SUFFIX,yingt.fun
+# > 钱迹
+DOMAIN-SUFFIX,qianjiapp.com
+DOMAIN,qianji.xxoojoke.com
+DOMAIN-SUFFIX,litangkj.com
+# > 招商银行
+DOMAIN,mobile-cmbchina-com-container-a1-new.35ae88dm2cos.eo.dnse2.com
