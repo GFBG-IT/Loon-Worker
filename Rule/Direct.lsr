@@ -1,6 +1,6 @@
 # 自定义直连、高优防误代理直连与 BT/PT 规则（已去重并剔除泛化全球 CDN/SaaS 及冲突规则）
-# RuleCount: 199
-# Updated: 2026-12-31
+# RuleCount: 206
+# Updated: 2027-01-01
 
 # 1. 操作系统 & 网络连接检测
 DOMAIN-SUFFIX,dns.msftncsi.com
@@ -242,3 +242,11 @@ DOMAIN,qianji.xxoojoke.com
 DOMAIN-SUFFIX,litangkj.com
 # > 招商银行
 DOMAIN,mobile-cmbchina-com-container-a1-new.35ae88dm2cos.eo.dnse2.com
+# > 内网与保留后缀
+DOMAIN-SUFFIX,lan
+DOMAIN-SUFFIX,local
+DOMAIN-SUFFIX,home
+DOMAIN-SUFFIX,internal
+DOMAIN-SUFFIX,router
+DOMAIN-SUFFIX,localdomain
+DOMAIN-SUFFIX,bogon

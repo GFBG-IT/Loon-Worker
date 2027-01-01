@@ -1,5 +1,5 @@
 # 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
-# RuleCount: 172
+# RuleCount: 227
 # Updated: 2027-01-01
 
 # 常用站点
@@ -98,13 +98,15 @@ DOMAIN,books.itunes.apple.com
 DOMAIN,api-glb-sea.smoot.apple.com
 DOMAIN,apple.comscoreresearch.com
 DOMAIN,gspe1-ssl.ls.apple.com
-# iCloud Private Relay（对齐可莉 iCloudPrivateRelay.lsr 全量 6 条 + Fastly 中继 2 条）
+# iCloud Private Relay（可莉 iCloudPrivateRelay.lsr 6 条 + canary 2 条 + Fastly 中继 2 条）
 DOMAIN-SUFFIX,mask.icloud.com
 DOMAIN,mask-api.icloud.com
 DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN,mask-api.fe.apple-dns.net
 DOMAIN,mask.apple-dns.net
 DOMAIN,mask-t.apple-dns.net
+DOMAIN,mask-canary.icloud.com
+DOMAIN,canary.mask.apple-dns.net
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,ohttp-relay1.fastly-edge.com
 # > Fileball
@@ -220,3 +222,57 @@ DOMAIN-SUFFIX,gudike.com
 DOMAIN-SUFFIX,acg.imscc.cc
 DOMAIN-SUFFIX,yhdm.io
 DOMAIN-SUFFIX,yeguodj.com
+# > 海外 CDN 与文件托管
+DOMAIN-SUFFIX,r2.dev
+DOMAIN-SUFFIX,supabase.co
+DOMAIN-SUFFIX,bunnycdn.com
+DOMAIN-SUFFIX,rackcdn.com
+DOMAIN-SUFFIX,scene7.com
+DOMAIN-SUFFIX,imgix.net
+DOMAIN-SUFFIX,cloudinary.com
+DOMAIN-SUFFIX,squarespace-cdn.com
+DOMAIN-SUFFIX,wixmp.com
+DOMAIN-SUFFIX,file.io
+DOMAIN-SUFFIX,tmpfiles.org
+DOMAIN-SUFFIX,b-cdn.net
+DOMAIN-SUFFIX,sirv.com
+DOMAIN-SUFFIX,imagekit.io
+DOMAIN-SUFFIX,cloudimg.io
+DOMAIN-SUFFIX,dwcdn.net
+DOMAIN-SUFFIX,fonts.com
+DOMAIN-SUFFIX,fonts.net
+DOMAIN-SUFFIX,widen.net
+DOMAIN-SUFFIX,wsimg.com
+DOMAIN-SUFFIX,mlcdn.com
+DOMAIN-SUFFIX,mqcdn.com
+DOMAIN-SUFFIX,nxedge.io
+DOMAIN-SUFFIX,pagecdn.io
+DOMAIN-SUFFIX,sqspcdn.com
+DOMAIN-SUFFIX,wpmucdn.com
+DOMAIN-SUFFIX,zohocdn.com
+DOMAIN-SUFFIX,cartocdn.com
+DOMAIN-SUFFIX,mintcdn.com
+DOMAIN-SUFFIX,oktacdn.com
+DOMAIN-SUFFIX,iframe.ly
+DOMAIN-SUFFIX,bstatic.com
+DOMAIN-SUFFIX,ebayimg.com
+DOMAIN-SUFFIX,ignimgs.com
+DOMAIN-SUFFIX,kym-cdn.com
+DOMAIN-SUFFIX,nordcdn.com
+DOMAIN-SUFFIX,rbxcdn.com
+DOMAIN-SUFFIX,tedcdn.com
+DOMAIN-SUFFIX,jwpsrv.com
+DOMAIN-SUFFIX,poecdn.net
+DOMAIN-SUFFIX,odycdn.com
+DOMAIN-SUFFIX,mubicdn.net
+DOMAIN-SUFFIX,xda-cdn.com
+DOMAIN-SUFFIX,yelpcdn.com
+DOMAIN-SUFFIX,iili.io
+DOMAIN-SUFFIX,imgbox.com
+DOMAIN-SUFFIX,pixhost.to
+DOMAIN-SUFFIX,postimg.cc
+DOMAIN-SUFFIX,simgbb.com
+DOMAIN-SUFFIX,wsrv.nl
+DOMAIN-SUFFIX,flagcdn.com
+DOMAIN-SUFFIX,pravatar.cc
+DOMAIN-SUFFIX,unavatar.io

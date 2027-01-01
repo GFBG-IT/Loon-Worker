@@ -1,6 +1,6 @@
 # 开发平台补充代理规则（配合可莉 GitHub / GitLab / Docker 规则使用）
-# RuleCount: 9
-# Updated: 2026-12-20
+# RuleCount: 32
+# Updated: 2027-01-01
 
 # > GitLab Pages
 DOMAIN-SUFFIX,gitlab.io
@@ -15,3 +15,28 @@ DOMAIN-SUFFIX,rust-lang.org
 DOMAIN-SUFFIX,rustup.rs
 DOMAIN-SUFFIX,crates.io
 DOMAIN-SUFFIX,docs.rs
+# > 包仓库
+DOMAIN-SUFFIX,pypi.org
+DOMAIN-SUFFIX,rubygems.org
+DOMAIN-SUFFIX,packagist.org
+DOMAIN-SUFFIX,pkg.dev
+# > 开发 CDN 与托管
+DOMAIN-SUFFIX,esm.sh
+DOMAIN-SUFFIX,js.org
+DOMAIN-SUFFIX,csb.app
+DOMAIN-SUFFIX,surge.sh
+DOMAIN-SUFFIX,vercel.dev
+DOMAIN-SUFFIX,bitbucket.io
+DOMAIN-SUFFIX,kinsta.page
+DOMAIN-SUFFIX,skypack.dev
+DOMAIN-SUFFIX,bundle.run
+DOMAIN-SUFFIX,jspm.io
+DOMAIN-SUFFIX,jspm.dev
+DOMAIN-SUFFIX,deno.land
+DOMAIN-SUFFIX,nest.land
+DOMAIN-SUFFIX,denopkg.com
+DOMAIN-SUFFIX,nodejs.org
+DOMAIN-SUFFIX,npmcdn.com
+DOMAIN-SUFFIX,unpkg.co
+DOMAIN-SUFFIX,shields.io
+DOMAIN-SUFFIX,badgen.net

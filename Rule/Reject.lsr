@@ -1,5 +1,5 @@
 # PCDN / 追踪 / 运营商劫持拦截规则（已去重内部覆盖项及插件精确后缀重复项，剔除整站误杀域名）
-# RuleCount: 730
+# RuleCount: 745
 # Updated: 2027-01-01
 
 # 1. 网心科技 / 迅雷系
@@ -778,3 +778,19 @@ DOMAIN-SUFFIX,sc-static.net
 DOMAIN-SUFFIX,hightouch-events.com
 # > Sift Science
 DOMAIN,api3.siftscience.com
+# > 遥测上报
+DOMAIN,api.segment.io
+DOMAIN,data.bilibili.com
+DOMAIN,dataflow.biliapi.com
+DOMAIN,stats.grafana.org
+DOMAIN,nom.telemetrydeck.com
+DOMAIN,aepxlg.adobe.com
+DOMAIN-SUFFIX,data.microsoft.com
+DOMAIN-SUFFIX,telemetry.mozilla.org
+DOMAIN-SUFFIX,in.applicationinsights.azure.com
+DOMAIN-SUFFIX,slackb.com
+DOMAIN-SUFFIX,femetrics.qagr.io
+DOMAIN-SUFFIX,data.grammarly.com
+DOMAIN-SUFFIX,gnar.grammarly.com
+DOMAIN-SUFFIX,femetrics.grammarly.io
+DOMAIN-WILDCARD,f-log*.grammarly.io
