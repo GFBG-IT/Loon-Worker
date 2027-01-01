@@ -1,6 +1,6 @@
 # 自定义代理与 Apple 海外受限代理规则（零 DOMAIN-KEYWORD，替代含关键词的 OneDrive/Stripe 并补齐 iCloud Private Relay）
-# RuleCount: 166
-# Updated: 2026-12-31
+# RuleCount: 172
+# Updated: 2027-01-01
 
 # 常用站点
 DOMAIN-SUFFIX,javtape.net
@@ -213,3 +213,10 @@ DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN,egv4py1c-ios.mobile-messenger.intercom.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomassets.com
+# > JAV
+DOMAIN-SUFFIX,txxkl7s60j.com
+DOMAIN-SUFFIX,ukaim.com
+DOMAIN-SUFFIX,gudike.com
+DOMAIN-SUFFIX,acg.imscc.cc
+DOMAIN-SUFFIX,yhdm.io
+DOMAIN-SUFFIX,yeguodj.com

@@ -1,6 +1,6 @@
 # PCDN / 追踪 / 运营商劫持拦截规则（已去重内部覆盖项及插件精确后缀重复项，剔除整站误杀域名）
-# RuleCount: 728
-# Updated: 2026-12-31
+# RuleCount: 730
+# Updated: 2027-01-01
 
 # 1. 网心科技 / 迅雷系
 DOMAIN-SUFFIX,onethingpcs.com
@@ -757,6 +757,7 @@ DOMAIN,o4511948001837056.ingest.de.sentry.io
 DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4508179396558848.ingest.us.sentry.io
+DOMAIN,o1158394.ingest.us.sentry.io
 # > 其他
 DOMAIN,t.imem.me
 DOMAIN,pulse.webbuilder.cloud
@@ -775,3 +776,5 @@ DOMAIN-SUFFIX,qvdt3feo.com
 DOMAIN-SUFFIX,sc-static.net
 # > Hightouch
 DOMAIN-SUFFIX,hightouch-events.com
+# > Sift Science
+DOMAIN,api3.siftscience.com
