@@ -1,5 +1,5 @@
 # 自定义直连、高优防误代理直连与 BT/PT 规则（已去重并剔除泛化全球 CDN/SaaS 及冲突规则）
-# RuleCount: 206
+# RuleCount: 218
 # Updated: 2027-01-01
 
 # 1. 操作系统 & 网络连接检测
@@ -16,6 +16,19 @@ DOMAIN-SUFFIX,ksyuncmdn.com
 DOMAIN-SUFFIX,alivod.com
 DOMAIN-SUFFIX,cdn-go.net
 DOMAIN-SUFFIX,cncssr.com
+# > 国内 CDN 与云解析
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,aliyuncs.com
+DOMAIN-SUFFIX,bdstatic.com
+DOMAIN-SUFFIX,bcebos.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,qiniucdn.com
+DOMAIN-SUFFIX,qbox.me
+DOMAIN-SUFFIX,myqcloud.com
+DOMAIN-SUFFIX,dnsv1.com
+DOMAIN-SUFFIX,alibabadns.com
+DOMAIN-SUFFIX,ks-cdn.com
+DOMAIN-SUFFIX,wangsucloud.com
 # 5. 国内关键互联网服务 & 企业官网
 DOMAIN-SUFFIX,tclai.top
 # 6. 其他可信服务（证书、通信、设备等）
