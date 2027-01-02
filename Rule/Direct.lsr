@@ -1,6 +1,6 @@
 # 自定义直连、高优防误代理直连与 BT/PT 规则（已去重并剔除泛化全球 CDN/SaaS 及冲突规则）
 # RuleCount: 218
-# Updated: 2027-01-01
+# Updated: 2027-01-02
 
 # 1. 操作系统 & 网络连接检测
 DOMAIN-SUFFIX,dns.msftncsi.com
@@ -106,7 +106,6 @@ DOMAIN,app-alpha.bytedance.net
 DOMAIN-SUFFIX,bytegecko.com
 DOMAIN-SUFFIX,volces.com
 DOMAIN-SUFFIX,zijieapi.com
-DOMAIN,p26-detailpage.byteimg.com
 DOMAIN-SUFFIX,ecombdapi.com
 # > 汽水音乐
 DOMAIN-SUFFIX,qishui.com
@@ -125,9 +124,9 @@ DOMAIN-SUFFIX,uc.cmd
 DOMAIN,unpm-upaas.quark.cn
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,amap.com
-DOMAIN,bluedot.is.autonavi.com.gds.alibabadns.com
 DOMAIN-SUFFIX,tao.co
 # > 腾讯
+DOMAIN-SUFFIX,ip.dnspod.net
 DOMAIN-SUFFIX,mta.qq.com
 DOMAIN-SUFFIX,woa.com
 DOMAIN-SUFFIX,map.qq.com
@@ -148,6 +147,8 @@ DOMAIN,e7366.dscb.akamaiedge.net
 # > AppCloudCDN
 DOMAIN,chassis-cdn.appcloudcdn.com
 DOMAIN,idaily-cdn.appcloudcdn.com
+# > SenPlayer
+DOMAIN-SUFFIX,senmuse.com
 # BT / PT 站点直连
 DOMAIN-SUFFIX,jptv.club
 DOMAIN-SUFFIX,audiences.me

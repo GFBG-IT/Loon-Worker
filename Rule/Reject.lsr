@@ -1,6 +1,6 @@
 # PCDN / 追踪 / 运营商劫持拦截规则（已去重内部覆盖项及插件精确后缀重复项，剔除整站误杀域名）
-# RuleCount: 745
-# Updated: 2027-01-01
+# RuleCount: 746
+# Updated: 2027-01-02
 
 # 1. 网心科技 / 迅雷系
 DOMAIN-SUFFIX,onethingpcs.com
@@ -794,3 +794,5 @@ DOMAIN-SUFFIX,data.grammarly.com
 DOMAIN-SUFFIX,gnar.grammarly.com
 DOMAIN-SUFFIX,femetrics.grammarly.io
 DOMAIN-WILDCARD,f-log*.grammarly.io
+# > TrafficGate
+DOMAIN,ad2.trafficgate.net
